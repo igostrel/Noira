@@ -5,4 +5,17 @@
     <loc>https://igostrel.github.io/</loc>
     <priority>1.0</priority>
   </url>
+  <url>
+    <loc>https://igostrel.github.io/index.html</loc>
+  </url>
+  <url>
+    <loc>https://igostrel.github.io/gallery.html</loc>
+  </url>
+  <url>
+    <loc>https://igostrel.github.io/about.html</loc>
+  </url>
+  <url>
+    <loc>https://igostrel.github.io/contact.html</loc>
+  </url>
+  
 </urlset>
