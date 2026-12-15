@@ -40,14 +40,42 @@
     <link href="css/swiper-custom-1.css" rel="stylesheet" type="text/css">
     <link href="css/colors/scheme-01.css" id="colors" rel="stylesheet" type="text/css">
 
-    <!-- Schema.Org: WebSite -->
+    <!-- Schema.Org: BreadcrumbList (Google Rich Results) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "Homely — резиденция в Бруклине",
-      "url": "https://homely.com/",
-      "inLanguage": "ru-RU"
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://homely.com/index.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Галерея",
+          "item": "https://homely.com/gallery.html"
+        }
+      ]
+    }
+    </script>
+
+    <!-- Schema.Org: VideoObject (Google Rich Results) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "VideoObject",
+      "name": "Видео-тур по резиденции Homely в Бруклине",
+      "description": "Полный видео-обзор резиденции Homely: гостиная, кухня, спальни, бассейн и прилегающая территория.",
+      "thumbnailUrl": [
+        "https://homely.com/images/gallery/1.webp",
+        "https://homely.com/images/gallery/2.webp"
+      ],
+      "uploadDate": "2025-01-15T08:00:00+03:00",
+      "contentUrl": "https://www.youtube.com/watch?v=JMyl8K2voHU",
+      "embedUrl": "https://www.youtube.com/embed/JMyl8K2voHU"
     }
     </script>
 
@@ -57,63 +85,15 @@
       "@context": "https://schema.org",
       "@type": "ImageGallery",
       "name": "Галерея резиденции Homely",
-      "description": "Фотоподборка интерьеров и экстерьеров резиденции Homely в Бруклине: гостиная, мастер-спальня, столовая, кухня, ванная комната, терраса.",
+      "description": "Фотоподборка интерьеров и экстерьеров резиденции Homely в Бруклине.",
       "url": "https://homely.com/gallery.html",
       "image": [
-        {
-          "@type": "ImageObject",
-          "contentUrl": "https://homely.com/images/gallery/1.webp",
-          "name": "Резиденция Homely — гостиная",
-          "caption": "Гостиная резиденции Homely",
-          "description": "Просторная гостиная с панорамными окнами и естественным освещением.",
-          "width": "1200",
-          "height": "800"
-        },
-        {
-          "@type": "ImageObject",
-          "contentUrl": "https://homely.com/images/gallery/2.webp",
-          "name": "Резиденция Homely — мастер-спальня",
-          "caption": "Мастер-спальня резиденции Homely",
-          "description": "Мастер-спальня площадью 16 м² с собственной ванной и гардеробной.",
-          "width": "1200",
-          "height": "800"
-        },
-        {
-          "@type": "ImageObject",
-          "contentUrl": "https://homely.com/images/gallery/3.webp",
-          "name": "Резиденция Homely — столовая",
-          "caption": "Столовая резиденции Homely",
-          "description": "Столовая площадью 15 м², объединённая с гостиной в открытую зону.",
-          "width": "1200",
-          "height": "800"
-        },
-        {
-          "@type": "ImageObject",
-          "contentUrl": "https://homely.com/images/gallery/4.webp",
-          "name": "Резиденция Homely — кухня",
-          "caption": "Кухня резиденции Homely",
-          "description": "Кухня площадью 15 м² с современным оборудованием.",
-          "width": "1200",
-          "height": "800"
-        },
-        {
-          "@type": "ImageObject",
-          "contentUrl": "https://homely.com/images/gallery/5.webp",
-          "name": "Резиденция Homely — ванная комната",
-          "caption": "Ванная комната резиденции Homely",
-          "description": "Ванная комната площадью 6 м² с современной отделкой.",
-          "width": "1200",
-          "height": "800"
-        },
-        {
-          "@type": "ImageObject",
-          "contentUrl": "https://homely.com/images/gallery/6.webp",
-          "name": "Резиденция Homely — терраса",
-          "caption": "Терраса резиденции Homely",
-          "description": "Открытая терраса с зоной отдыха и видом на сад.",
-          "width": "1200",
-          "height": "800"
-        }
+        { "@type": "ImageObject", "contentUrl": "https://homely.com/images/gallery/1.webp", "name": "Резиденция Homely — гостиная", "caption": "Гостиная резиденции Homely", "width": "1200", "height": "800" },
+        { "@type": "ImageObject", "contentUrl": "https://homely.com/images/gallery/2.webp", "name": "Резиденция Homely — мастер-спальня", "caption": "Мастер-спальня резиденции Homely", "width": "1200", "height": "800" },
+        { "@type": "ImageObject", "contentUrl": "https://homely.com/images/gallery/3.webp", "name": "Резиденция Homely — столовая", "caption": "Столовая резиденции Homely", "width": "1200", "height": "800" },
+        { "@type": "ImageObject", "contentUrl": "https://homely.com/images/gallery/4.webp", "name": "Резиденция Homely — кухня", "caption": "Кухня резиденции Homely", "width": "1200", "height": "800" },
+        { "@type": "ImageObject", "contentUrl": "https://homely.com/images/gallery/5.webp", "name": "Резиденция Homely — ванная комната", "caption": "Ванная комната резиденции Homely", "width": "1200", "height": "800" },
+        { "@type": "ImageObject", "contentUrl": "https://homely.com/images/gallery/6.webp", "name": "Резиденция Homely — терраса", "caption": "Терраса резиденции Homely", "width": "1200", "height": "800" }
       ]
     }
     </script>
@@ -173,15 +153,14 @@
     }
     </script>
 
-    <!-- Schema.Org: BreadcrumbList -->
+    <!-- Schema.Org: WebSite -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Главная", "item": "https://homely.com/index.html" },
-        { "@type": "ListItem", "position": 2, "name": "Галерея", "item": "https://homely.com/gallery.html" }
-      ]
+      "@type": "WebSite",
+      "name": "Homely — резиденция в Бруклине",
+      "url": "https://homely.com/",
+      "inLanguage": "ru-RU"
     }
     </script>
 </head>
