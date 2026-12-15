@@ -12,14 +12,26 @@
     <meta name="author" content="Homely">
     <meta name="google-site-verification" content="tUb_-MkFlwXyxq2pEdD8mNzNJX4mnqwOR9HpKB16E5I" />
 
-    <!-- Open Graph -->
+    <!-- Open Graph (ogp.me) -->
     <meta property="og:type" content="website">
     <meta property="og:title" content="Резиденция Homely — дом в Бруклине | Главная">
     <meta property="og:description" content="1665 кв. футов, 5 спален, 5 ванных, бассейн и умный дом. Цена $250 000. Бруклин, Нью-Йорк.">
     <meta property="og:url" content="https://homely.com/index.html">
     <meta property="og:image" content="https://homely.com/images/slider/1.webp">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Резиденция Homely — фасад дома в Бруклине">
     <meta property="og:locale" content="ru_RU">
     <meta property="og:site_name" content="Homely">
+    <meta property="og:phone_number" content="+1-234-5678">
+    <meta property="og:email" content="contact@homely.com">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Резиденция Homely — дом в Бруклине">
+    <meta name="twitter:description" content="1665 кв. футов, 5 спален, 5 ванных, бассейн и умный дом. Цена $250 000.">
+    <meta name="twitter:image" content="https://homely.com/images/slider/1.webp">
+    <meta name="twitter:image:alt" content="Резиденция Homely — фасад дома в Бруклине">
 
     <!-- CSS Files
     ================================================== -->
@@ -32,13 +44,36 @@
     <link href="css/colors/scheme-01.css" id="colors" rel="stylesheet" type="text/css">
     <link href="css/datepicker.css" rel="stylesheet" type="text/css">
 
-    <!-- Schema.Org -->
+    <!-- Schema.Org: WebSite -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Residence",
+      "@type": "WebSite",
+      "name": "Homely — резиденция в Бруклине",
+      "url": "https://homely.com/",
+      "inLanguage": "ru-RU",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://homely.com/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+    </script>
+
+    <!-- Schema.Org: RealEstateListing -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateListing",
       "name": "Резиденция Homely — дом в Бруклине",
-      "description": "Резиденция Homely: 1665 кв. футов, 5 спален, 5 ванных, бассейн, умный дом, солнечные панели.",
+      "description": "Резиденция Homely: 1665 кв. футов, 5 спален, 5 ванных, бассейн, умный дом, солнечные панели, парковка на 5 машин.",
+      "url": "https://homely.com/index.html",
+      "datePosted": "2025-01-15",
+      "image": [
+        "https://homely.com/images/slider/1.webp",
+        "https://homely.com/images/slider/2.webp",
+        "https://homely.com/images/gallery/1.webp"
+      ],
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "742 Evergreen Terrace",
@@ -47,22 +82,128 @@
         "postalCode": "11201",
         "addressCountry": "US"
       },
-      "numberOfRooms": 9,
-      "numberOfBedrooms": 5,
-      "numberOfBathroomsTotal": 5,
-      "floorSize": { "@type": "QuantitativeValue", "value": 1665, "unitCode": "FTK" },
-      "yearBuilt": 2019,
       "offers": {
         "@type": "Offer",
         "price": 250000,
         "priceCurrency": "USD",
-        "availability": "https://schema.org/InStock"
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2025-01-15",
+        "seller": {
+          "@type": "RealEstateAgent",
+          "name": "Emily Rodriguez",
+          "telephone": "+1-234-5678",
+          "email": "contact@homely.com"
+        }
       },
-      "amenityFeature": [
-        { "@type": "LocationFeatureSpecification", "name": "Smart Home", "value": true },
-        { "@type": "LocationFeatureSpecification", "name": "Solar Powered", "value": true },
-        { "@type": "LocationFeatureSpecification", "name": "Swimming Pool", "value": true },
-        { "@type": "LocationFeatureSpecification", "name": "Home Security", "value": true }
+      "containsPlace": {
+        "@type": "Residence",
+        "name": "Резиденция Homely",
+        "numberOfRooms": 9,
+        "numberOfBedrooms": 5,
+        "numberOfBathroomsTotal": 5,
+        "floorSize": { "@type": "QuantitativeValue", "value": 1665, "unitCode": "FTK" },
+        "yearBuilt": 2019,
+        "amenityFeature": [
+          { "@type": "LocationFeatureSpecification", "name": "Smart Home", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Solar Powered", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Swimming Pool", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Home Security", "value": true }
+        ]
+      }
+    }
+    </script>
+
+    <!-- Schema.Org: Organization -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Homely",
+      "url": "https://homely.com/",
+      "logo": "https://homely.com/images/logo.webp",
+      "description": "Резиденция Homely — дом в Бруклине по адресу 742 Evergreen Terrace.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "742 Evergreen Terrace",
+        "addressLocality": "Brooklyn",
+        "addressRegion": "NY",
+        "postalCode": "11201",
+        "addressCountry": "US"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+1-234-5678",
+        "email": "contact@homely.com",
+        "contactType": "sales",
+        "availableLanguage": ["English", "Russian"]
+      },
+      "sameAs": [
+        "https://www.facebook.com/homely",
+        "https://www.instagram.com/homely",
+        "https://twitter.com/homely",
+        "https://www.youtube.com/homely"
+      ]
+    }
+    </script>
+
+    <!-- Schema.Org: RealEstateAgent -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateAgent",
+      "name": "Emily Rodriguez",
+      "image": "https://homely.com/images/team/1.webp",
+      "telephone": "+1-234-5678",
+      "email": "contact@homely.com",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Homely"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Brooklyn"
+      }
+    }
+    </script>
+
+    <!-- Schema.Org: VideoObject -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "VideoObject",
+      "name": "Видео-тур по резиденции Homely в Бруклине",
+      "description": "Полный видео-обзор резиденции Homely: гостиная, кухня, спальни, бассейн и прилегающая территория.",
+      "thumbnailUrl": "https://homely.com/images/background/1.webp",
+      "uploadDate": "2025-01-15",
+      "contentUrl": "https://www.youtube.com/watch?v=JMyl8K2voHU",
+      "embedUrl": "https://www.youtube.com/embed/JMyl8K2voHU"
+    }
+    </script>
+
+    <!-- Schema.Org: ImageObject (галерея) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ImageGallery",
+      "name": "Галерея резиденции Homely",
+      "description": "Интерьеры резиденции Homely в Бруклине: гостиная, мастер-спальня, столовая, кухня, ванная комната.",
+      "image": [
+        { "@type": "ImageObject", "contentUrl": "https://homely.com/images/gallery/1.webp", "name": "Резиденция Homely — гостиная", "caption": "Гостиная резиденции Homely" },
+        { "@type": "ImageObject", "contentUrl": "https://homely.com/images/gallery/2.webp", "name": "Резиденция Homely — мастер-спальня", "caption": "Мастер-спальня резиденции Homely" },
+        { "@type": "ImageObject", "contentUrl": "https://homely.com/images/gallery/3.webp", "name": "Резиденция Homely — столовая", "caption": "Столовая резиденции Homely" },
+        { "@type": "ImageObject", "contentUrl": "https://homely.com/images/gallery/4.webp", "name": "Резиденция Homely — кухня", "caption": "Кухня резиденции Homely" },
+        { "@type": "ImageObject", "contentUrl": "https://homely.com/images/gallery/5.webp", "name": "Резиденция Homely — ванная комната", "caption": "Ванная комната резиденции Homely" }
+      ]
+    }
+    </script>
+
+    <!-- Schema.Org: BreadcrumbList -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Главная", "item": "https://homely.com/index.html" }
       ]
     }
     </script>
@@ -952,10 +1093,10 @@
                         <div>
                             <img src="images/logo-white.webp" class="w-150px" alt="Резиденция Homely — логотип"><br>
                             <div class="social-icons mb-sm-30 mt-4">
-                                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
-                                <a href="#"><i class="fa-brands fa-instagram"></i></a>
-                                <a href="#"><i class="fa-brands fa-twitter"></i></a>
-                                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                                <a href="https://www.facebook.com/homely"><i class="fa-brands fa-facebook-f"></i></a>
+                                <a href="https://www.instagram.com/homely"><i class="fa-brands fa-instagram"></i></a>
+                                <a href="https://twitter.com/homely"><i class="fa-brands fa-twitter"></i></a>
+                                <a href="https://www.youtube.com/homely"><i class="fa-brands fa-youtube"></i></a>
                             </div>
 
                         </div>
@@ -992,5 +1133,7 @@
     <script src="js/custom-swiper-1.js"></script>
 
 </body>
+
+</html>
 
 </html>
