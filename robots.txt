@@ -2,5 +2,4 @@ User-agent: *
 Allow: /
 Disallow:
 
-Sitemap: https://homely.com/sitemap.xml
-Sitemap: https://homely.com/sitemap-images.xml
+Sitemap: https://igostrel.github.io/sitemap.xml
