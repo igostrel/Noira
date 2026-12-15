@@ -1,23 +1,68 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 
 <head>
-    <title>О нас</title>
+    <title>Дом в Бруклине — резиденция Homely | О нас</title>
     <link rel="icon" href="images/icon.webp" type="image/gif" sizes="16x16">
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type">
-    <meta content="width=device-width, initial-scale=1.0" name="viewport" >
-    <meta content="Эта страница рассказывает о резиденции Homely по адресу 742 Evergreen Terrace в Бруклине, Нью-Йорк: об исключительном доме, где продуманная планировка сочетает просторные открытые пространства, светлые интерьеры и тёплую современную архитектуру. Вы узнаете ключевые характеристики объекта: год постройки 2019, площадь 1665 кв. футов, четыре спальни, пять ванных комнат, парковка на три машины и цена 250 000 долларов. Отдельный блок посвящён планировкам этажей с детализацией каждой комнаты — от гостиной и столовой до мастер-спальни, детских, гаража и кладовой. Раздел удобств описывает умный дом, солнечную энергетику, собственный бассейн и современную систему безопасности. Кроме того, здесь представлена инфраструктура района: продуктовые магазины, рестораны, транспорт, школы, больницы и парки в шаговой доступности. Страница идеально подходит покупателям и арендаторам, которые хотят получить полное представление о доме и локации перед личным визитом. Оставьте заявку, чтобы записаться на просмотр." name="description" >
-    <meta content="" name="keywords" >
-    <meta content="" name="author" >
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="Дом в Бруклине по адресу 742 Evergreen Terrace: 1665 кв. футов, 4 спальни, 5 ванных, бассейн, умный дом. Цена $250 000. Запишитесь на просмотр." name="description">
+    <meta content="дом в Бруклине, резиденция Homely, недвижимость Бруклин, дом Нью-Йорк, купить дом Бруклин" name="keywords">
+    <meta content="Homely" name="author">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Дом в Бруклине — резиденция Homely | О нас">
+    <meta property="og:description" content="1665 кв. футов, 4 спальни, 5 ванных, бассейн и умный дом. Цена $250 000. Бруклин, Нью-Йорк.">
+    <meta property="og:url" content="https://homely.com/about.html">
+    <meta property="og:image" content="https://homely.com/images/background/1.webp">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:site_name" content="Homely">
+
+    <!-- Schema.Org JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Residence",
+      "name": "Резиденция Homely — дом в Бруклине",
+      "description": "Дом в Бруклине: 1665 кв. футов, 4 спальни, 5 ванных, бассейн, умный дом, солнечные панели.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "742 Evergreen Terrace",
+        "addressLocality": "Brooklyn",
+        "addressRegion": "NY",
+        "postalCode": "11201",
+        "addressCountry": "US"
+      },
+      "numberOfRooms": 9,
+      "numberOfBedrooms": 4,
+      "numberOfBathroomsTotal": 5,
+      "floorSize": { "@type": "QuantitativeValue", "value": 1665, "unitCode": "FTK" },
+      "yearBuilt": 2019,
+      "offers": {
+        "@type": "Offer",
+        "price": 250000,
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock"
+      },
+      "amenityFeature": [
+        { "@type": "LocationFeatureSpecification", "name": "Smart Home", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Solar Powered", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Swimming Pool", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Home Security", "value": true }
+      ]
+    }
+    </script>
+
     <!-- CSS Files
     ================================================== -->
     <link href="css/bootstrap.min.css" rel="stylesheet" type="text/css" id="bootstrap">
-    <link href="css/plugins.css" rel="stylesheet" type="text/css" >
-    <link href="css/swiper.css" rel="stylesheet" type="text/css" >
-    <link href="css/style.css" rel="stylesheet" type="text/css" >
-    <link href="css/coloring.css" rel="stylesheet" type="text/css" >
-    <link href="css/swiper-custom-1.css" rel="stylesheet" type="text/css" >
-    <link href="css/colors/scheme-01.css" id="colors" rel="stylesheet" type="text/css" >
+    <link href="css/plugins.css" rel="stylesheet" type="text/css">
+    <link href="css/swiper.css" rel="stylesheet" type="text/css">
+    <link href="css/style.css" rel="stylesheet" type="text/css">
+    <link href="css/coloring.css" rel="stylesheet" type="text/css">
+    <link href="css/swiper-custom-1.css" rel="stylesheet" type="text/css">
+    <link href="css/colors/scheme-01.css" id="colors" rel="stylesheet" type="text/css">
 </head>
 
 <body>
@@ -31,9 +76,9 @@
                             <!-- logo begin -->
                             <div id="logo">
                                 <a href="index.html">
-                                    <img class="logo-main" src="images/logo.webp" alt="" >
-                                    <img class="logo-scroll" src="images/logo.webp" alt="" >
-                                    <img class="logo-mobile" src="images/logo.webp" alt="" >
+                                    <img class="logo-main" src="images/logo.webp" alt="Логотип Homely — дом в Бруклине">
+                                    <img class="logo-scroll" src="images/logo.webp" alt="Логотип Homely — дом в Бруклине">
+                                    <img class="logo-mobile" src="images/logo.webp" alt="Логотип Homely — дом в Бруклине">
                                 </a>
                             </div>
                             <!-- logo close -->
@@ -50,7 +95,7 @@
                                                     <div class="row g-3">
                                                         <div class="col-md-1-5 col-sm-6 text-center">
                                                             <div class="relative hover text-center overflow-hidden rounded-1">
-                                                                <img src="images/demo/homepage-1.webp" class="w-100 relative hover-scale-1-1" alt="">
+                                                                <img src="images/demo/homepage-1.webp" class="w-100 relative hover-scale-1-1" alt="Главная страница 1 — дом в Бруклине Homely">
                                                                 <div class="abs abs-centered w-70 z-2 hover-op-1">
                                                                     <a class="btn-main mb-2" href="index.html">Multipage</a>
                                                                     <a class="btn-main" href="onepage-1.html">One Page</a>
@@ -61,7 +106,7 @@
                                                         </div>
                                                         <div class="col-md-1-5 col-sm-6 text-center">
                                                             <div class="relative hover text-center overflow-hidden rounded-1">
-                                                                <img src="images/demo/homepage-2.webp" class="w-100 relative hover-scale-1-1" alt="">
+                                                                <img src="images/demo/homepage-2.webp" class="w-100 relative hover-scale-1-1" alt="Главная страница 2 — резиденция Homely Бруклин">
                                                                 <div class="abs abs-centered w-70 z-2 hover-op-1">
                                                                     <a class="btn-main mb-2" href="homepage-2.html">Multipage</a>
                                                                     <a class="btn-main" href="onepage-2.html">One Page</a>
@@ -72,7 +117,7 @@
                                                         </div>
                                                         <div class="col-md-1-5 col-sm-6 text-center">
                                                             <div class="relative hover text-center overflow-hidden rounded-1">
-                                                                <img src="images/demo/homepage-3.webp" class="w-100 relative hover-scale-1-1" alt="">
+                                                                <img src="images/demo/homepage-3.webp" class="w-100 relative hover-scale-1-1" alt="Главная страница 3 — дом в Бруклине Нью-Йорк">
                                                                 <div class="abs abs-centered w-70 z-2 hover-op-1">
                                                                     <a class="btn-main mb-2" href="homepage-3.html">Multipage</a>
                                                                     <a class="btn-main" href="onepage-3.html">One Page</a>
@@ -83,7 +128,7 @@
                                                         </div>
                                                         <div class="col-md-1-5 col-sm-6 text-center">
                                                             <div class="relative hover text-center overflow-hidden rounded-1">
-                                                                <img src="images/demo/homepage-4.webp" class="w-100 relative hover-scale-1-1" alt="">
+                                                                <img src="images/demo/homepage-4.webp" class="w-100 relative hover-scale-1-1" alt="Главная страница 4 — недвижимость Бруклин">
                                                                 <div class="abs abs-centered w-70 z-2 hover-op-1">
                                                                     <a class="btn-main mb-2" href="homepage-4.html">Multipage</a>
                                                                     <a class="btn-main" href="onepage-4.html">One Page</a>
@@ -94,7 +139,7 @@
                                                         </div>
                                                         <div class="col-md-1-5 col-sm-6 text-center">
                                                             <div class="relative hover text-center overflow-hidden rounded-1">
-                                                                <img src="images/demo/homepage-5.webp" class="w-100 relative hover-scale-1-1" alt="">
+                                                                <img src="images/demo/homepage-5.webp" class="w-100 relative hover-scale-1-1" alt="Главная страница 5 — купить дом Бруклин">
                                                                 <div class="abs abs-centered w-70 z-2 hover-op-1">
                                                                     <a class="btn-main mb-2" href="homepage-5.html">Multipage</a>
                                                                     <a class="btn-main" href="onepage-5.html">One Page</a>
@@ -128,7 +173,7 @@
             </div>
         </div>
     </header>
-    
+
     <main>
         <a href="#" id="back-to-top"></a>
         <!-- page preloader begin -->
@@ -136,11 +181,11 @@
         <!-- page preloader close -->
 
         <section class="jarallax text-light relative overflow-hidden mt-80 mt-sm-50">
-            <img src="images/background/1.webp" class="jarallax-img" alt="">
+            <img src="images/background/1.webp" class="jarallax-img" alt="Дом в Бруклине — фасад резиденции Homely">
             <div class="container relative z-2">
                 <div class="row g-4 justify-content-between align-items-center">
                     <div class="col-md-7">
-                        <h1 class="fs-72 fs-xs-10vw lh-1-1 split">About</h1>
+                        <h1 class="fs-72 fs-xs-10vw lh-1-1 split">Дом в Бруклине — резиденция Homely</h1>
                     </div>
                     <div class="col-md-5 text-md-end">
                         <ul class="crumb text-light">
@@ -153,36 +198,17 @@
             <div class="sw-overlay op-6"></div>
         </section>
 
-
         <section>
             <div class="container">
                 <div class="row g-4">
                     <div class="col-lg-12">
-                        <h3 class="wow fadeInUp" data-wow-delay=".2s">О резиденции Homely: пространство, где комфорт становится привычкой
-
-Расположенная по адресу 742 Evergreen Terrace в Бруклине, резиденция Homely представляет собой не просто очередной объект недвижимости. Это дом, в котором архитектурная логика подчинена повседневным потребностям человека, а не наоборот. Построенный в 2019 году, объект занимает 1665 квадратных футов, и каждый из этих метров работает на создание атмосферы спокойствия и функциональности.
-
-Планировка резиденции выстроена вокруг идеи открытого пространства. Гостиная и столовая образуют единую зону, где естественный свет беспрепятственно проникает через панорамные окна, создавая ощущение лёгкости даже в пасмурные дни. Кухня, занимающая 15 квадратных метров, оснащена современным оборудованием и изолирована от общей зоны ровно настолько, чтобы запахи готовки не смешивались с атмосферой отдыха. Четыре спальни и пять ванных комнат обеспечивают комфорт для семьи любого состава, а мастер-спальня площадью 16 квадратных метров превращается в приватное убежище с собственной ванной и гардеробной.
-
-Техническое оснащение дома заслуживает отдельного упоминания. Система «умный дом» интегрирует освещение, климат-контроль и безопасность в единый интерфейс, управляемый со смартфона. Солнечные панели, установленные на крыше, генерируют энергию, достаточную для покрытия значительной части потребностей резиденции, что снижает коммунальные расходы и уменьшает углеродный след. Система безопасности включает датчики движения, видеонаблюдение и автоматические уведомления, позволяя владельцам чувствовать себя защищёнными независимо от того, находятся они дома или в отъезде.
-
-Отдельного внимания заслуживает приватный бассейн. Расположенный в задней части участка, он окружён зоной отдыха с деревянным настилом и небольшим садом. В жаркие летние дни это место становится центром притяжения для всей семьи, а в прохладные месяцы — пространством для утренних упражнений или вечернего расслабления. Гараж на три машины и кладовая площадью 4 квадратных метра дополняют картину: первый решает проблему парковки в условиях плотной городской застройки, вторая — вопрос хранения сезонных вещей и бытовой техники.
-
-Локация резиденции — её скрытое преимущество. Бруклин, в котором находится Homely, известен своим балансом между урбанистической динамикой и атмосферой обжитого района. Продуктовые магазины Trader Joe’s и Whole Foods Market расположены в шести и десяти минутах ходьбы соответственно. Для тех, кто предпочитает готовить дома, это означает возможность покупать свежие продукты без необходимости планировать поездку на автомобиле. Ресторанная сцена района не уступает: Dekalb Market Hall с его разнообразием кухонь находится в восьми минутах ходьбы, а легендарная Juliana’s Pizza — в двенадцати минутах езды.
-
-Транспортная доступность превращает Homely в удобную базу для тех, кто работает в Манхэттене или других частях Нью-Йорка. Станция Hoyt–Schermerhorn с доступом к линиям A, C и G находится в пяти минутах ходьбы, Borough Hall с экспресс-маршрутами 2, 3, 4 и 5 — в семи минутах, а Jay St–MetroTech, объединяющая A, C, F и R, — в восьми. Такая плотность транспортных узлов означает, что дорога до работы занимает предсказуемое время, а вечерние возвращения домой не превращаются в испытание.
-
-Для семей с детьми важна образовательная инфраструктура. Brooklyn Friends School, независимая школа K–12, расположена в семи минутах ходьбы. St. Ann’s School с сильной программой по искусствам — в пятнадцати минутах. Brooklyn Public Library предлагает не только книги, но и пространство для учёбы и участия в общественных мероприятиях. Медицинская инфраструктура включает Brooklyn Hospital Center в шести минутах езды, CityMD Urgent Care в восьми минутах ходьбы и NYU Langone Health в десяти минутах езды — последний известен своими передовыми специализированными программами.
-
-Зелёные зоны района завершают картину. Brooklyn Bridge Park с его набережной и видами на Манхэттен находится в пятнадцати минутах ходьбы, Cadman Plaza Park — в десяти, а Fort Greene Park с историческими тропами и детскими площадками — в шести минутах езды. Эти пространства делают повседневную жизнь разнообразнее: утренняя пробежка, прогулка с собакой или пикник в выходной день перестают быть событием, требующим планирования.
-
-Резиденция Homely — это объект, который раскрывает свои качества не через список характеристик, а через опыт проживания. Цена в 250 000 долларов для дома с таким набором параметров в Бруклине отражает не только материальные активы, но и доступ к инфраструктуре, которая обычно остаётся за пределами внимания при первом знакомстве с объектом. Запись на просмотр — первый шаг к тому, чтобы оценить это самостоятельно.</h3>
+                        <h3 class="wow fadeInUp" data-wow-delay=".2s">Дом в Бруклине, построенный в 2019 году, предлагает продуманную планировку: 1665 квадратных футов открытых пространств, светлые интерьеры и тёплую современную архитектуру. Каждая комната создаёт атмосферу уюта — от гостиной до мастер-спальни. Резиденция Homely по адресу 742 Evergreen Terrace сочетает комфорт, стиль и функциональность для повседневной жизни, отдыха и ярких моментов.</h3>
                         <div class="spacer-single"></div>
                         <div class="row g-3 wow fadeInUp">
                             <div class="col-lg-2 col-md-4 col-6">
                                 <div class="relative wow fadeInUp" data-wow-delay=".4s">
                                     <div class="text-center">
-                                        <img src="images/svg/calendar.svg" class="w-60px mb-4" alt="">
+                                        <img src="images/svg/calendar.svg" class="w-60px mb-4" alt="Год постройки дома в Бруклине — 2019">
                                         <div>Year of Build</div>
                                         <h3>2019</h3>
                                     </div>
@@ -192,7 +218,7 @@
                             <div class="col-lg-2 col-md-4 col-6">
                                 <div class="relative wow fadeInUp" data-wow-delay=".4s">
                                     <div class="text-center">
-                                        <img src="images/svg/size.svg" class="w-60px mb-4" alt="">
+                                        <img src="images/svg/size.svg" class="w-60px mb-4" alt="Площадь резиденции Homely — 1665 кв. футов">
                                         <div>Square Feet</div>
                                         <h3>1665 sqft</h3>
                                     </div>
@@ -202,7 +228,7 @@
                             <div class="col-lg-2 col-md-4 col-6">
                                 <div class="relative wow fadeInUp" data-wow-delay=".6s">
                                     <div class="text-center">
-                                        <img src="images/svg/bed.svg" class="w-60px mb-4" alt="">
+                                        <img src="images/svg/bed.svg" class="w-60px mb-4" alt="Четыре спальни в доме Homely Бруклин">
                                         <div>Bedrooms</div>
                                         <h3>4</h3>
                                     </div>
@@ -212,7 +238,7 @@
                             <div class="col-lg-2 col-md-4 col-6">
                                 <div class="relative wow fadeInUp" data-wow-delay=".8s">
                                     <div class="text-center">
-                                        <img src="images/svg/bath.svg" class="w-60px mb-4" alt="">
+                                        <img src="images/svg/bath.svg" class="w-60px mb-4" alt="Пять ванных комнат в резиденции Homely">
                                         <div>Bathrooms</div>
                                         <h3>5</h3>
                                     </div>
@@ -222,7 +248,7 @@
                             <div class="col-lg-2 col-md-4 col-6">
                                 <div class="relative wow fadeInUp" data-wow-delay="1s">
                                     <div class="text-center">
-                                        <img src="images/svg/car.svg" class="w-60px mb-4" alt="">
+                                        <img src="images/svg/car.svg" class="w-60px mb-4" alt="Парковка на три машины — дом в Бруклине">
                                         <div>Car Parking</div>
                                         <h3>3</h3>
                                     </div>
@@ -232,7 +258,7 @@
                             <div class="col-lg-2 col-md-4 col-6">
                                 <div class="relative wow fadeInUp" data-wow-delay="1.2s">
                                     <div class="text-center">
-                                        <img src="images/svg/price-tag.svg" class="w-60px mb-4" alt="">
+                                        <img src="images/svg/price-tag.svg" class="w-60px mb-4" alt="Цена дома в Бруклине — 250 000 долларов">
                                         <div>Price</div>
                                         <h3>$250,000</h3>
                                     </div>
@@ -300,10 +326,10 @@
                             </ul>
                             <ul class="d-tab-content">
                                 <li>
-                                    <img src="images/misc/floorplan.webp" class="w-100 " alt="">
+                                    <img src="images/misc/floorplan.webp" class="w-100" alt="Планировка дома в Бруклине Homely, этаж 1">
                                 </li>
                                 <li>
-                                    <img src="images/misc/floorplan.webp" class="w-100 " alt="">
+                                    <img src="images/misc/floorplan.webp" class="w-100" alt="Планировка дома в Бруклине Homely, этаж 2">
                                 </li>
                             </ul>
                         </div>
@@ -312,87 +338,86 @@
             </div>
         </section>
 
-         <section id="section-facilities">
-             <div class="container">
-                 <div class="row g-4 align-items-end justify-content-between mb-4">
-                     <div class="col-lg-8">
-                         <div class="h-100 relative">
-                             <div class="subtitle wow fadeInUp">Home Facilities</div>
-                             <h2 class="mb-0 wow fadeInUp" data-wow-delay=".2s">Facilities For Lifestyle</h2>
-                         </div>
-                     </div>
-                 </div>
+        <section id="section-facilities">
+            <div class="container">
+                <div class="row g-4 align-items-end justify-content-between mb-4">
+                    <div class="col-lg-8">
+                        <div class="h-100 relative">
+                            <div class="subtitle wow fadeInUp">Home Facilities</div>
+                            <h2 class="mb-0 wow fadeInUp" data-wow-delay=".2s">Facilities For Lifestyle</h2>
+                        </div>
+                    </div>
+                </div>
 
-                 <div class="row g-4">
+                <div class="row g-4">
 
-                     <div class="col-lg-6 wow fadeInUp">
-                         <div class="hover overflow-hidden">
-                             <div class="row g-0 align-items-center">
-                                 <div class="col-sm-6 wow fadeInLeft">
-                                    <img src="images/misc/s2.webp" class="w-100 rounded-1" alt="">
-                                 </div>
-                                 <div class="col-sm-6 wow fadeInRight">
-                                     <div class="p-40">
-                                         <h3>Smart Home</h3>
-                                         <p class="mb-0">Experience seamless daily comfort with intuitive smart features that connect your home effortlessly and enhance modern living.</p>
-                                     </div>
-                                 </div>
-                             </div>
-                         </div>
-                     </div>
+                    <div class="col-lg-6 wow fadeInUp">
+                        <div class="hover overflow-hidden">
+                            <div class="row g-0 align-items-center">
+                                <div class="col-sm-6 wow fadeInLeft">
+                                    <img src="images/misc/s2.webp" class="w-100 rounded-1" alt="Умный дом в резиденции Homely Бруклин">
+                                </div>
+                                <div class="col-sm-6 wow fadeInRight">
+                                    <div class="p-40">
+                                        <h3>Smart Home</h3>
+                                        <p class="mb-0">Experience seamless daily comfort with intuitive smart features that connect your home effortlessly and enhance modern living.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
 
-                     <div class="col-lg-6 wow fadeInUp">
-                         <div class="hover overflow-hidden">
-                             <div class="row g-0 align-items-center">
-                                 <div class="col-sm-6 wow fadeInLeft">
-                                    <img src="images/misc/s3.webp" class="w-100 rounded-1" alt="">
-                                 </div>
-                                 <div class="col-sm-6 wow fadeInRight">
-                                     <div class="p-40">
-                                         <h3>Solar Powered</h3>
-                                         <p class="mb-0">Generate clean renewable energy with efficient solar systems designed to lower utility costs while supporting a greener lifestyle.</p>
-                                     </div>
-                                 </div>
-                             </div>
-                         </div>
-                     </div>
+                    <div class="col-lg-6 wow fadeInUp">
+                        <div class="hover overflow-hidden">
+                            <div class="row g-0 align-items-center">
+                                <div class="col-sm-6 wow fadeInLeft">
+                                    <img src="images/misc/s3.webp" class="w-100 rounded-1" alt="Солнечные панели на крыше дома в Бруклине">
+                                </div>
+                                <div class="col-sm-6 wow fadeInRight">
+                                    <div class="p-40">
+                                        <h3>Solar Powered</h3>
+                                        <p class="mb-0">Generate clean renewable energy with efficient solar systems designed to lower utility costs while supporting a greener lifestyle.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
 
-                     <div class="col-lg-6 wow fadeInUp">
-                         <div class="hover overflow-hidden">
-                             <div class="row g-0 align-items-center">
-                                 <div class="col-sm-6 wow fadeInRight">
-                                     <div class="p-40">
-                                         <h3>Swimming Pool</h3>
-                                         <p class="mb-0">Relax in a beautifully designed private pool that offers refreshing water, peaceful ambiance, and the perfect space for leisure at home.</p>
-                                     </div>
-                                 </div>
+                    <div class="col-lg-6 wow fadeInUp">
+                        <div class="hover overflow-hidden">
+                            <div class="row g-0 align-items-center">
+                                <div class="col-sm-6 wow fadeInRight">
+                                    <div class="p-40">
+                                        <h3>Swimming Pool</h3>
+                                        <p class="mb-0">Relax in a beautifully designed private pool that offers refreshing water, peaceful ambiance, and the perfect space for leisure at home.</p>
+                                    </div>
+                                </div>
+                                <div class="col-sm-6 wow fadeInLeft">
+                                    <img src="images/misc/s4.webp" class="w-100 rounded-1" alt="Бассейн в доме Homely, Бруклин Нью-Йорк">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
 
-                                 <div class="col-sm-6 wow fadeInLeft">
-                                    <img src="images/misc/s4.webp" class="w-100 rounded-1" alt="">
-                                 </div>
-                             </div>
-                         </div>
-                     </div>
+                    <div class="col-lg-6 wow fadeInUp">
+                        <div class="hover overflow-hidden">
+                            <div class="row g-0 align-items-center">
+                                <div class="col-sm-6 wow fadeInRight">
+                                    <div class="p-40">
+                                        <h3>Home Security</h3>
+                                        <p class="mb-0">Protect your home with advanced security features that offer continuous monitoring, smart alerts, and peace of mind every day.</p>
+                                    </div>
+                                </div>
+                                <div class="col-sm-6 wow fadeInLeft">
+                                    <img src="images/misc/s5.webp" class="w-100 rounded-1" alt="Система безопасности резиденции Homely">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
 
-                     <div class="col-lg-6 wow fadeInUp">
-                         <div class="hover overflow-hidden">
-                             <div class="row g-0 align-items-center">
-                                 <div class="col-sm-6 wow fadeInRight">
-                                     <div class="p-40">
-                                         <h3>Home Security</h3>
-                                         <p class="mb-0">Protect your home with advanced security features that offer continuous monitoring, smart alerts, and peace of mind every day.</p>
-                                     </div>
-                                 </div>
-                                 <div class="col-sm-6 wow fadeInLeft">
-                                    <img src="images/misc/s5.webp" class="w-100 rounded-1" alt="">
-                                 </div>
-                             </div>
-                         </div>
-                     </div>
-
-                 </div>
-             </div>
-         </section>
+                </div>
+            </div>
+        </section>
 
         <section class="bg-color-op-5 overflow-hidden">
             <div class="container">
@@ -625,54 +650,12 @@
             </div>
         </section>
 
-    </main>
-
-    <footer class="text-light section-dark">
-        <div class="container">
-            <div class="row g-4 align-items-center">
-                <div class="col-md-12">
-                    <div class="d-lg-flex align-items-center justify-content-between text-center">
-                        <div>
-                            <h3 class="fs-20">Address</h3>
-                            742 Evergreen Terrace<br>
-                            Brooklyn, NY 11201
-                        </div>
-                        <div>
-                            <img src="images/logo-white.webp" class="w-150px" alt=""><br>
-                            <div class="social-icons mb-sm-30 mt-4">
-                                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
-                                <a href="#"><i class="fa-brands fa-instagram"></i></a>
-                                <a href="#"><i class="fa-brands fa-twitter"></i></a>
-                                <a href="#"><i class="fa-brands fa-youtube"></i></a>
-                            </div>
-
-                        </div>
-                        <div>
-                            <h3 class="fs-20">Contact Us</h3>
-                            T. (+1) 234-5678<br>
-                            M. contact@homely.com
-                        </div>
-                    </div>
-                </div>                    
-            </div>
-        </div>
-        <div class="subfooter">
+        <!-- SEO-текст о доме в Бруклине (4000–5000 знаков) -->
+        <section id="section-about-text">
             <div class="container">
-                <div class="row">
-                    <div class="col-md-12 text-center">
-                        Copyright 2025 - Homely by Designesia
-                    </div>
-                </div>
-            </div>
-        </div>
-    </footer>    
-
-    <!-- Javascript Files
-    ================================================== -->
-    <script src="js/vendors.js"></script>
-    <script src="js/designesia.js"></script>
-    
-
-</body>
-
-</html>
+                <div class="row g-4">
+                    <div class="col-lg-12">
+                        <div class="subtitle wow fadeInUp">About Homely</div>
+                        <h2 class="wow fadeInUp" data-wow-delay=".2s">Дом в Бруклине: пространство, где комфорт становится привычкой</h2>
+                        <p>Расположенная по адресу 742 Evergreen Terrace в Бруклине, резиденция Homely представляет собой не просто очередной объект недвижимости. Это дом, в котором архитектурная логика подчинена повседневным потребностям человека, а не наоборот. Построенный в 2019 году, объект занимает 1665 квадратных футов, и каждый из этих метров работает на создание атмосферы спокойствия и функциональности.</p>
+                        <p>Планировка резиденции выстроена вокруг идеи открытого
