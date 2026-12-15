@@ -3,3 +3,4 @@ Allow: /
 Disallow:
 
 Sitemap: https://igostrel.github.io/sitemap.xml
+Sitemap: https://homely.com/sitemap-images.xml
