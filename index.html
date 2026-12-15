@@ -13,6 +13,7 @@
     <meta name="author" content="Homely">
     <meta name="google-site-verification" content="tUb_-MkFlwXyxq2pEdD8mNzNJX4mnqwOR9HpKB16E5I" />
 
+    <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:title" content="Резиденция Homely — дом в Бруклине | Главная">
     <meta property="og:description" content="1665 кв. футов, 5 спален, 5 ванных, бассейн и умный дом. Цена $250 000. Бруклин, Нью-Йорк.">
@@ -26,12 +27,14 @@
     <meta property="og:phone_number" content="+1-234-5678">
     <meta property="og:email" content="contact@homely.com">
 
+    <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Резиденция Homely — дом в Бруклине">
     <meta name="twitter:description" content="1665 кв. футов, 5 спален, 5 ванных, бассейн и умный дом. Цена $250 000.">
     <meta name="twitter:image" content="https://igostrel.github.io/Noira/images/slider/1.webp">
     <meta name="twitter:image:alt" content="Резиденция Homely — фасад дома в Бруклине">
 
+    <!-- CSS Files -->
     <link href="/Noira/css/bootstrap.min.css" rel="stylesheet" type="text/css" id="bootstrap">
     <link href="/Noira/css/plugins.css" rel="stylesheet" type="text/css">
     <link href="/Noira/css/swiper.css" rel="stylesheet" type="text/css">
@@ -41,6 +44,7 @@
     <link href="/Noira/css/colors/scheme-01.css" id="colors" rel="stylesheet" type="text/css">
     <link href="/Noira/css/datepicker.css" rel="stylesheet" type="text/css">
 
+    <!-- Schema.Org: WebSite -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -56,6 +60,7 @@
     }
     </script>
 
+    <!-- Schema.Org: RealEstateListing -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -108,6 +113,7 @@
     }
     </script>
 
+    <!-- Schema.Org: Organization -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -140,6 +146,7 @@
     }
     </script>
 
+    <!-- Schema.Org: RealEstateAgent -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -153,6 +160,7 @@
     }
     </script>
 
+    <!-- Schema.Org: VideoObject -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -166,6 +174,7 @@
     }
     </script>
 
+    <!-- Schema.Org: ImageGallery -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -182,6 +191,7 @@
     }
     </script>
 
+    <!-- Schema.Org: BreadcrumbList -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -191,6 +201,27 @@
       ]
     }
     </script>
+
+    <!-- Адаптивные размеры для проблемных картинок (object-fit: cover) -->
+    <style>
+        .hero-card-img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 6px;
+            display: block;
+        }
+        .facility-img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+            display: block;
+        }
+        @media (max-width: 767px) {
+            .hero-card-img { height: 160px; }
+            .facility-img { height: 200px; }
+        }
+    </style>
 </head>
 
 <body>
@@ -331,10 +362,14 @@
                                 <h5 class="mb-lg-0 mb-sm-5 wow fadeIn" data-wow-delay=".5s">742 Evergreen Terrace Brooklyn, NY 11201</h5>
                             </div>
                             <div class="col-lg-6">
-                                <div class="p-4 bg-blur rounded-1 h-100 wow zoomIn">
+                                <div class="p-4 bg-blur rounded-1 wow zoomIn">
                                     <div class="row g-4 align-items-center">
                                         <div class="col-6">
-                                            <img src="/Noira/images/misc/s1.webp" class="w-100 rounded-1 wow scaleIn" alt="Резиденция Homely — интерьер гостиной" title="Светлая гостиная с панорамными окнами" width="480" height="480" loading="lazy">
+                                            <img src="/Noira/images/misc/s1.webp"
+                                                 class="hero-card-img"
+                                                 alt="Резиденция Homely — интерьер гостиной"
+                                                 title="Светлая гостиная с панорамными окнами"
+                                                 loading="lazy">
                                         </div>
                                         <div class="col-6">
                                             <h3>Live Your Dream</h3>
@@ -434,7 +469,7 @@
                         <div class="hover overflow-hidden">
                             <div class="row g-0 align-items-center">
                                 <div class="col-sm-6 wow fadeInLeft">
-                                    <img src="/Noira/images/misc/s2.webp" class="w-100 rounded-1" alt="Умный дом резиденции Homely" title="Система умного дома с управлением со смартфона" width="720" height="480" loading="lazy">
+                                    <img src="/Noira/images/misc/s2.webp" class="facility-img" alt="Умный дом резиденции Homely" title="Система умного дома с управлением со смартфона" loading="lazy">
                                 </div>
                                 <div class="col-sm-6 wow fadeInRight">
                                     <div class="p-40">
@@ -450,7 +485,7 @@
                         <div class="hover overflow-hidden">
                             <div class="row g-0 align-items-center">
                                 <div class="col-sm-6 wow fadeInLeft">
-                                    <img src="/Noira/images/misc/s3.webp" class="w-100 rounded-1" alt="Солнечные панели резиденции Homely" title="Солнечные панели на крыше дома" width="480" height="480" loading="lazy">
+                                    <img src="/Noira/images/misc/s3.webp" class="facility-img" alt="Солнечные панели резиденции Homely" title="Солнечные панели на крыше дома" loading="lazy">
                                 </div>
                                 <div class="col-sm-6 wow fadeInRight">
                                     <div class="p-40">
@@ -472,7 +507,7 @@
                                     </div>
                                 </div>
                                 <div class="col-sm-6 wow fadeInLeft">
-                                    <img src="/Noira/images/misc/s4.webp" class="w-100 rounded-1" alt="Бассейн резиденции Homely" title="Приватный бассейн с зоной отдыха" width="480" height="480" loading="lazy">
+                                    <img src="/Noira/images/misc/s4.webp" class="facility-img" alt="Бассейн резиденции Homely" title="Приватный бассейн с зоной отдыха" loading="lazy">
                                 </div>
                             </div>
                         </div>
@@ -488,7 +523,7 @@
                                     </div>
                                 </div>
                                 <div class="col-sm-6 wow fadeInLeft">
-                                    <img src="/Noira/images/misc/s5.webp" class="w-100 rounded-1" alt="Безопасность резиденции Homely" title="Система безопасности с видеонаблюдением" width="480" height="480" loading="lazy">
+                                    <img src="/Noira/images/misc/s5.webp" class="facility-img" alt="Безопасность резиденции Homely" title="Система безопасности с видеонаблюдением" loading="lazy">
                                 </div>
                             </div>
                         </div>
@@ -497,6 +532,7 @@
             </div>
         </section>
 
+        <!-- SEO-текст -->
         <section id="section-about-text">
             <div class="container">
                 <div class="row g-4">
@@ -528,7 +564,7 @@
                                     <div class="player circle wow scaleIn"><span></span></div>
                                 </div>
                                 <div class="absolute w-100 h-100 top-0 bg-dark hover-op-05"></div>
-                                <img src="/Noira/images/background/1.webp" class="w-100 hover-scale-1-1" alt="Резиденция Homely — видео-тур по дому" title="Видео-обзор дома в Бруклине" width="1080" height="720" loading="lazy">
+                                <img src="/Noira/images/background/1.webp" class="w-100 hover-scale-1-1" alt="Резиденция Homely — видео-тур по дому" title="Видео-обзор дома в Бруклине" loading="lazy">
                                 <div class="wm abs-center z-2 fw-600 text-uppercase bottom-0">tour</div>
                             </div>
                         </a>
@@ -563,12 +599,12 @@
                             <ul class="d-tab-content">
                                 <li>
                                     <a href="/Noira/images/misc/floorplan.webp" class="image-popup d-block hover" data-lightbox="floorplan" title="Планировка резиденции Homely: первый этаж">
-                                        <img src="/Noira/images/misc/floorplan.webp" class="w-100" alt="Планировка резиденции Homely, этаж 1" title="План первого этажа дома" width="720" height="480" loading="lazy">
+                                        <img src="/Noira/images/misc/floorplan.webp" class="w-100" alt="Планировка резиденции Homely, этаж 1" title="План первого этажа дома" loading="lazy">
                                     </a>
                                 </li>
                                 <li>
                                     <a href="/Noira/images/misc/floorplan.webp" class="image-popup d-block hover" data-lightbox="floorplan" title="Планировка резиденции Homely: второй этаж">
-                                        <img src="/Noira/images/misc/floorplan.webp" class="w-100" alt="Планировка резиденции Homely, этаж 2" title="План второго этажа дома" width="720" height="480" loading="lazy">
+                                        <img src="/Noira/images/misc/floorplan.webp" class="w-100" alt="Планировка резиденции Homely, этаж 2" title="План второго этажа дома" loading="lazy">
                                     </a>
                                 </li>
                             </ul>
@@ -602,7 +638,7 @@
                             <div class="item">
                                 <a href="/Noira/images/gallery/1.webp" class="image-popup d-block hover" data-lightbox="gallery" title="Гостиная резиденции Homely: панорамные окна и открытая планировка">
                                     <div class="relative overflow-hidden rounded-1">
-                                        <img src="/Noira/images/gallery/1.webp" class="w-100 hover-scale-1-2" alt="Резиденция Homely — гостиная" title="Просторная гостиная с панорамными окнами" width="480" height="320" loading="lazy">
+                                        <img src="/Noira/images/gallery/1.webp" class="w-100 hover-scale-1-2" alt="Резиденция Homely — гостиная" title="Просторная гостиная с панорамными окнами" loading="lazy">
                                         <div class="abs z-2 bottom-0 mb-3 w-100 text-center hover-op-0"><h4 class="text-light mb-3">Living Room</h4></div>
                                         <div class="gradient-edge-bottom abs w-100 h-50 op-5 bottom-0"></div>
                                     </div>
@@ -611,7 +647,7 @@
                             <div class="item">
                                 <a href="/Noira/images/gallery/2.webp" class="image-popup d-block hover" data-lightbox="gallery" title="Мастер-спальня резиденции Homely: 16 м², собственная ванная">
                                     <div class="relative overflow-hidden rounded-1">
-                                        <img src="/Noira/images/gallery/2.webp" class="w-100 hover-scale-1-2" alt="Резиденция Homely — мастер-спальня" title="Приватное убежище с собственной ванной" width="480" height="320" loading="lazy">
+                                        <img src="/Noira/images/gallery/2.webp" class="w-100 hover-scale-1-2" alt="Резиденция Homely — мастер-спальня" title="Приватное убежище с собственной ванной" loading="lazy">
                                         <div class="abs z-2 bottom-0 mb-3 w-100 text-center hover-op-0"><h4 class="text-light mb-3">Master Bedroom</h4></div>
                                         <div class="gradient-edge-bottom abs w-100 h-50 op-5 bottom-0"></div>
                                     </div>
@@ -620,7 +656,7 @@
                             <div class="item">
                                 <a href="/Noira/images/gallery/3.webp" class="image-popup d-block hover" data-lightbox="gallery" title="Столовая резиденции Homely: 15 м², объединена с гостиной">
                                     <div class="relative overflow-hidden rounded-1">
-                                        <img src="/Noira/images/gallery/3.webp" class="w-100 hover-scale-1-2" alt="Резиденция Homely — столовая" title="Открытая зона столовой с естественным светом" width="480" height="320" loading="lazy">
+                                        <img src="/Noira/images/gallery/3.webp" class="w-100 hover-scale-1-2" alt="Резиденция Homely — столовая" title="Открытая зона столовой с естественным светом" loading="lazy">
                                         <div class="abs z-2 bottom-0 mb-3 w-100 text-center hover-op-0"><h4 class="text-light mb-3">Dinning Room</h4></div>
                                         <div class="gradient-edge-bottom abs w-100 h-50 op-5 bottom-0"></div>
                                     </div>
@@ -629,7 +665,7 @@
                             <div class="item">
                                 <a href="/Noira/images/gallery/4.webp" class="image-popup d-block hover" data-lightbox="gallery" title="Кухня резиденции Homely: 15 м², современное оборудование">
                                     <div class="relative overflow-hidden rounded-1">
-                                        <img src="/Noira/images/gallery/4.webp" class="w-100 hover-scale-1-2" alt="Резиденция Homely — кухня" title="Кухня с современной техникой" width="480" height="320" loading="lazy">
+                                        <img src="/Noira/images/gallery/4.webp" class="w-100 hover-scale-1-2" alt="Резиденция Homely — кухня" title="Кухня с современной техникой" loading="lazy">
                                         <div class="abs z-2 bottom-0 mb-3 w-100 text-center hover-op-0"><h4 class="text-light mb-3">Kitchen</h4></div>
                                         <div class="gradient-edge-bottom abs w-100 h-50 op-5 bottom-0"></div>
                                     </div>
@@ -638,7 +674,7 @@
                             <div class="item">
                                 <a href="/Noira/images/gallery/5.webp" class="image-popup d-block hover" data-lightbox="gallery" title="Ванная комната резиденции Homely: 6 м², современная отделка">
                                     <div class="relative overflow-hidden rounded-1">
-                                        <img src="/Noira/images/gallery/5.webp" class="w-100 hover-scale-1-2" alt="Резиденция Homely — ванная комната" title="Ванная с современной сантехникой" width="480" height="320" loading="lazy">
+                                        <img src="/Noira/images/gallery/5.webp" class="w-100 hover-scale-1-2" alt="Резиденция Homely — ванная комната" title="Ванная с современной сантехникой" loading="lazy">
                                         <div class="abs z-2 bottom-0 mb-3 w-100 text-center hover-op-0"><h4 class="text-light mb-3">Bathroom</h4></div>
                                         <div class="gradient-edge-bottom abs w-100 h-50 op-5 bottom-0"></div>
                                     </div>
@@ -825,7 +861,5 @@
     <script src="/Noira/js/swiper.js"></script>
     <script src="/Noira/js/custom-swiper-1.js"></script>
 
-</body>
-</html>
 </body>
 </html>
