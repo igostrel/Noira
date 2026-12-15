@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="https://www.yandex.ru/schemas/sitemap-image/1.1">
+
+  <url>
+    <loc>https://homely.com/gallery.html</loc>
+    <image:image><image:loc>https://homely.com/images/gallery/1.webp</image:loc><image:title>Гостиная резиденции Homely</image:title><image:caption>Гостиная с панорамными окнами</image:caption></image:image>
+    <image:image><image:loc>https://homely.com/images/gallery/2.webp</image:loc><image:title>Мастер-спальня резиденции Homely</image:title><image:caption>Мастер-спальня 16 м²</image:caption></image:image>
+    <image:image><image:loc>https://homely.com/images/gallery/3.webp</image:loc><image:title>Столовая резиденции Homely</image:title><image:caption>Столовая 15 м²</image:caption></image:image>
+    <image:image><image:loc>https://homely.com/images/gallery/4.webp</image:loc><image:title>Кухня резиденции Homely</image:title><image:caption>Кухня 15 м²</image:caption></image:image>
+    <image:image><image:loc>https://homely.com/images/gallery/5.webp</image:loc><image:title>Ванная комната резиденции Homely</image:title><image:caption>Ванная 6 м²</image:caption></image:image>
+    <image:image><image:loc>https://homely.com/images/gallery/6.webp</image:loc><image:title>Терраса резиденции Homely</image:title><image:caption>Терраса с видом на сад</image:caption></image:image>
+    <image:image><image:loc>https://homely.com/images/misc/s1.webp</image:loc><image:title>Интерьер гостиной резиденции Homely</image:title><image:caption>Светлый интерьер гостиной</image:caption></image:image>
+    <image:image><image:loc>https://homely.com/images/misc/s2.webp</image:loc><image:title>Умный дом резиденции Homely</image:title><image:caption>Система умного дома</image:caption></image:image>
+    <image:image><image:loc>https://homely.com/images/misc/s3.webp</image:loc><image:title>Солнечные панели резиденции Homely</image:title><image:caption>Солнечные панели на крыше</image:caption></image:image>
+    <image:image><image:loc>https://homely.com/images/misc/s4.webp</image:loc><image:title>Бассейн резиденции Homely</image:title><image:caption>Приватный бассейн</image:caption></image:image>
+    <image:image><image:loc>https://homely.com/images/misc/s5.webp</image:loc><image:title>Безопасность резиденции Homely</image:title><image:caption>Система безопасности</image:caption></image:image>
+    <image:image><image:loc>https://homely.com/images/background/1.webp</image:loc><image:title>Фасад резиденции Homely</image:title><image:caption>Фасад дома в Бруклине</image:caption></image:image>
+    <image:image><image:loc>https://homely.com/images/slider/1.webp</image:loc><image:title>Экстерьер резиденции Homely</image:title><image:caption>Вид с улицы</image:caption></image:image>
+    <image:image><image:loc>https://homely.com/images/slider/2.webp</image:loc><image:title>Вечернее освещение резиденции Homely</image:title><image:caption>Дом вечером</image:caption></image:image>
+    <image:image><image:loc>https://homely.com/images/misc/floorplan.webp</image:loc><image:title>Планировка резиденции Homely</image:title><image:caption>План первого этажа</image:caption></image:image>
+  </url>
+
+</urlset>
