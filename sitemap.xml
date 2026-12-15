@@ -1,189 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--Generated with https://sitemap-xml.ru, updated for image sitemap-->
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="https://www.yandex.ru/schemas/sitemap-image/1.1"
-        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/siteindex.xsd">
-
+<!--Generated with https://sitemap-xml.ru-->
+<urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/siteindex.xsd">
   <url>
     <loc>https://igostrel.github.io/</loc>
     <priority>1.0</priority>
-    <image:image>
-      <image:loc>https://igostrel.github.io/images/slider/1.webp</image:loc>
-      <image:title>Резиденция Homely — фасад дома в Бруклине</image:title>
-      <image:caption>Фасад резиденции Homely на 742 Evergreen Terrace</image:caption>
-    </image:image>
   </url>
-
   <url>
     <loc>https://igostrel.github.io/index.html</loc>
-    <image:image>
-      <image:loc>https://igostrel.github.io/images/slider/1.webp</image:loc>
-      <image:title>Резиденция Homely — экстерьер</image:title>
-      <image:caption>Вид на дом с улицы Evergreen Terrace</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://igostrel.github.io/images/slider/2.webp</image:loc>
-      <image:title>Резиденция Homely — вечерний вид</image:title>
-      <image:caption>Дом в вечернее время с подсветкой</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://igostrel.github.io/images/misc/s1.webp</image:loc>
-      <image:title>Интерьер гостиной резиденции Homely</image:title>
-      <image:caption>Светлая гостиная с панорамными окнами</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://igostrel.github.io/images/misc/s2.webp</image:loc>
-      <image:title>Умный дом резиденции Homely</image:title>
-      <image:caption>Система умного дома с управлением со смартфона</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://igostrel.github.io/images/misc/s3.webp</image:loc>
-      <image:title>Солнечные панели резиденции Homely</image:title>
-      <image:caption>Солнечные панели на крыше дома</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://igostrel.github.io/images/misc/s4.webp</image:loc>
-      <image:title>Бассейн резиденции Homely</image:title>
-      <image:caption>Приватный бассейн с зоной отдыха</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://igostrel.github.io/images/misc/s5.webp</image:loc>
-      <image:title>Безопасность резиденции Homely</image:title>
-      <image:caption>Система безопасности с видеонаблюдением</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://igostrel.github.io/images/background/1.webp</image:loc>
-      <image:title>Фасад резиденции Homely</image:title>
-      <image:caption>Фасад дома в Бруклине, Нью-Йорк</image:caption>
-    </image:image>
   </url>
-
   <url>
     <loc>https://igostrel.github.io/gallery.html</loc>
-    <image:image>
-      <image:loc>https://igostrel.github.io/images/gallery/1.webp</image:loc>
-      <image:title>Гостиная резиденции Homely</image:title>
-      <image:caption>Гостиная с панорамными окнами</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://igostrel.github.io/images/gallery/2.webp</image:loc>
-      <image:title>Мастер-спальня резиденции Homely</image:title>
-      <image:caption>Мастер-спальня площадью 16 м²</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://igostrel.github.io/images/gallery/3.webp</image:loc>
-      <image:title>Столовая резиденции Homely</image:title>
-      <image:caption>Столовая площадью 15 м²</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://igostrel.github.io/images/gallery/4.webp</image:loc>
-      <image:title>Кухня резиденции Homely</image:title>
-      <image:caption>Кухня площадью 15 м²</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://igostrel.github.io/images/gallery/5.webp</image:loc>
-      <image:title>Ванная комната резиденции Homely</image:title>
-      <image:caption>Ванная площадью 6 м²</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://igostrel.github.io/images/gallery/6.webp</image:loc>
-      <image:title>Терраса резиденции Homely</image:title>
-      <image:caption>Терраса с видом на сад</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://igostrel.github.io/images/misc/s1.webp</image:loc>
-      <image:title>Интерьер гостиной резиденции Homely</image:title>
-      <image:caption>Светлый интерьер гостиной</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://igostrel.github.io/images/misc/s2.webp</image:loc>
-      <image:title>Умный дом резиденции Homely</image:title>
-      <image:caption>Система умного дома</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://igostrel.github.io/images/misc/s3.webp</image:loc>
-      <image:title>Солнечные панели резиденции Homely</image:title>
-      <image:caption>Солнечные панели на крыше</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://igostrel.github.io/images/misc/s4.webp</image:loc>
-      <image:title>Бассейн резиденции Homely</image:title>
-      <image:caption>Приватный бассейн</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://igostrel.github.io/images/misc/s5.webp</image:loc>
-      <image:title>Безопасность резиденции Homely</image:title>
-      <image:caption>Система безопасности</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://igostrel.github.io/images/background/1.webp</image:loc>
-      <image:title>Фасад резиденции Homely</image:title>
-      <image:caption>Фасад дома в Бруклине</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://igostrel.github.io/images/slider/1.webp</image:loc>
-      <image:title>Экстерьер резиденции Homely</image:title>
-      <image:caption>Вид с улицы</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://igostrel.github.io/images/slider/2.webp</image:loc>
-      <image:title>Вечернее освещение резиденции Homely</image:title>
-      <image:caption>Дом вечером</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://igostrel.github.io/images/misc/floorplan.webp</image:loc>
-      <image:title>Планировка резиденции Homely</image:title>
-      <image:caption>План первого этажа</image:caption>
-    </image:image>
   </url>
-
   <url>
     <loc>https://igostrel.github.io/about.html</loc>
-    <image:image>
-      <image:loc>https://igostrel.github.io/images/background/1.webp</image:loc>
-      <image:title>Резиденция Homely — фон страницы О нас</image:title>
-      <image:caption>Фасад дома в Бруклине</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://igostrel.github.io/images/misc/floorplan.webp</image:loc>
-      <image:title>Планировка резиденции Homely</image:title>
-      <image:caption>Планировка этажей дома</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://igostrel.github.io/images/misc/s2.webp</image:loc>
-      <image:title>Умный дом резиденции Homely</image:title>
-      <image:caption>Умный дом в Бруклине</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://igostrel.github.io/images/misc/s3.webp</image:loc>
-      <image:title>Солнечные панели резиденции Homely</image:title>
-      <image:caption>Солнечная энергетика дома</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://igostrel.github.io/images/misc/s4.webp</image:loc>
-      <image:title>Бассейн резиденции Homely</image:title>
-      <image:caption>Бассейн дома в Бруклине</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://igostrel.github.io/images/misc/s5.webp</image:loc>
-      <image:title>Безопасность резиденции Homely</image:title>
-      <image:caption>Система безопасности дома</image:caption>
-    </image:image>
   </url>
-
   <url>
     <loc>https://igostrel.github.io/contact.html</loc>
-    <image:image>
-      <image:loc>https://igostrel.github.io/images/background/1.webp</image:loc>
-      <image:title>Резиденция Homely — контакты</image:title>
-      <image:caption>Дом в Бруклине, контактная страница</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://igostrel.github.io/images/team/1.webp</image:loc>
-      <image:title>Эмили Родригес — агент резиденции Homely</image:title>
-      <image:caption>Агент по продаже дома в Бруклине</image:caption>
-    </image:image>
   </url>
-
+  
 </urlset>
