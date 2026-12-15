@@ -12,7 +12,7 @@
     <meta name="author" content="Homely">
     <meta name="google-site-verification" content="tUb_-MkFlwXyxq2pEdD8mNzNJX4mnqwOR9HpKB16E5I" />
 
-    <!-- Open Graph (ogp.me) -->
+    <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:title" content="Резиденция Homely — дом в Бруклине | Главная">
     <meta property="og:description" content="1665 кв. футов, 5 спален, 5 ванных, бассейн и умный дом. Цена $250 000. Бруклин, Нью-Йорк.">
@@ -33,8 +33,7 @@
     <meta name="twitter:image" content="https://homely.com/images/slider/1.webp">
     <meta name="twitter:image:alt" content="Резиденция Homely — фасад дома в Бруклине">
 
-    <!-- CSS Files
-    ================================================== -->
+    <!-- CSS Files -->
     <link href="css/bootstrap.min.css" rel="stylesheet" type="text/css" id="bootstrap">
     <link href="css/plugins.css" rel="stylesheet" type="text/css">
     <link href="css/swiper.css" rel="stylesheet" type="text/css">
@@ -155,14 +154,8 @@
       "image": "https://homely.com/images/team/1.webp",
       "telephone": "+1-234-5678",
       "email": "contact@homely.com",
-      "worksFor": {
-        "@type": "Organization",
-        "name": "Homely"
-      },
-      "areaServed": {
-        "@type": "City",
-        "name": "Brooklyn"
-      }
+      "worksFor": { "@type": "Organization", "name": "Homely" },
+      "areaServed": { "@type": "City", "name": "Brooklyn" }
     }
     </script>
 
@@ -180,7 +173,7 @@
     }
     </script>
 
-    <!-- Schema.Org: ImageObject (галерея) -->
+    <!-- Schema.Org: ImageGallery -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -217,15 +210,13 @@
                 <div class="col-md-12">
                     <div class="de-flex">
                         <div class="de-flex-col">
-                            <!-- logo begin -->
                             <div id="logo">
                                 <a href="index.html">
-                                    <img class="logo-main" src="images/logo.webp" alt="Резиденция Homely — логотип">
-                                    <img class="logo-scroll" src="images/logo.webp" alt="Резиденция Homely — логотип">
-                                    <img class="logo-mobile" src="images/logo.webp" alt="Резиденция Homely — логотип">
+                                    <img class="logo-main" src="images/logo.webp" alt="Резиденция Homely — логотип" title="Логотип Homely" width="150" height="50">
+                                    <img class="logo-scroll" src="images/logo.webp" alt="Резиденция Homely — логотип" title="Логотип Homely" width="150" height="50">
+                                    <img class="logo-mobile" src="images/logo.webp" alt="Резиденция Homely — логотип" title="Логотип Homely" width="150" height="50">
                                 </a>
                             </div>
-                            <!-- logo close -->
                         </div>
 
                         <div class="de-flex-col">
@@ -239,7 +230,10 @@
                                                     <div class="row g-3">
                                                         <div class="col-md-1-5 col-sm-6 text-center">
                                                             <div class="relative hover text-center overflow-hidden rounded-1">
-                                                                <img src="images/demo/homepage-1.webp" class="w-100 relative hover-scale-1-1" alt="Главная страница 1 — резиденция Homely">
+                                                                <img src="images/demo/homepage-1.webp"
+                                                                     srcset="images/demo/homepage-1-480.webp 480w, images/demo/homepage-1-540.webp 540w, images/demo/homepage-1-720.webp 720w, images/demo/homepage-1-1080.webp 1080w"
+                                                                     sizes="(max-width: 600px) 480px, 240px"
+                                                                     class="w-100 relative hover-scale-1-1" alt="Главная страница 1 — резиденция Homely" title="Вариант дизайна главной страницы 1" width="480" height="320" loading="lazy">
                                                                 <div class="abs abs-centered w-70 z-2 hover-op-1">
                                                                     <a class="btn-main mb-2" href="index.html">Multipage</a>
                                                                     <a class="btn-main" href="onepage-1.html">One Page</a>
@@ -250,7 +244,10 @@
                                                         </div>
                                                         <div class="col-md-1-5 col-sm-6 text-center">
                                                             <div class="relative hover text-center overflow-hidden rounded-1">
-                                                                <img src="images/demo/homepage-2.webp" class="w-100 relative hover-scale-1-1" alt="Главная страница 2 — резиденция Homely">
+                                                                <img src="images/demo/homepage-2.webp"
+                                                                     srcset="images/demo/homepage-2-480.webp 480w, images/demo/homepage-2-540.webp 540w, images/demo/homepage-2-720.webp 720w, images/demo/homepage-2-1080.webp 1080w"
+                                                                     sizes="(max-width: 600px) 480px, 240px"
+                                                                     class="w-100 relative hover-scale-1-1" alt="Главная страница 2 — резиденция Homely" title="Вариант дизайна главной страницы 2" width="480" height="320" loading="lazy">
                                                                 <div class="abs abs-centered w-70 z-2 hover-op-1">
                                                                     <a class="btn-main mb-2" href="homepage-2.html">Multipage</a>
                                                                     <a class="btn-main" href="onepage-2.html">One Page</a>
@@ -261,7 +258,10 @@
                                                         </div>
                                                         <div class="col-md-1-5 col-sm-6 text-center">
                                                             <div class="relative hover text-center overflow-hidden rounded-1">
-                                                                <img src="images/demo/homepage-3.webp" class="w-100 relative hover-scale-1-1" alt="Главная страница 3 — резиденция Homely">
+                                                                <img src="images/demo/homepage-3.webp"
+                                                                     srcset="images/demo/homepage-3-480.webp 480w, images/demo/homepage-3-540.webp 540w, images/demo/homepage-3-720.webp 720w, images/demo/homepage-3-1080.webp 1080w"
+                                                                     sizes="(max-width: 600px) 480px, 240px"
+                                                                     class="w-100 relative hover-scale-1-1" alt="Главная страница 3 — резиденция Homely" title="Вариант дизайна главной страницы 3" width="480" height="320" loading="lazy">
                                                                 <div class="abs abs-centered w-70 z-2 hover-op-1">
                                                                     <a class="btn-main mb-2" href="homepage-3.html">Multipage</a>
                                                                     <a class="btn-main" href="onepage-3.html">One Page</a>
@@ -272,7 +272,10 @@
                                                         </div>
                                                         <div class="col-md-1-5 col-sm-6 text-center">
                                                             <div class="relative hover text-center overflow-hidden rounded-1">
-                                                                <img src="images/demo/homepage-4.webp" class="w-100 relative hover-scale-1-1" alt="Главная страница 4 — резиденция Homely">
+                                                                <img src="images/demo/homepage-4.webp"
+                                                                     srcset="images/demo/homepage-4-480.webp 480w, images/demo/homepage-4-540.webp 540w, images/demo/homepage-4-720.webp 720w, images/demo/homepage-4-1080.webp 1080w"
+                                                                     sizes="(max-width: 600px) 480px, 240px"
+                                                                     class="w-100 relative hover-scale-1-1" alt="Главная страница 4 — резиденция Homely" title="Вариант дизайна главной страницы 4" width="480" height="320" loading="lazy">
                                                                 <div class="abs abs-centered w-70 z-2 hover-op-1">
                                                                     <a class="btn-main mb-2" href="homepage-4.html">Multipage</a>
                                                                     <a class="btn-main" href="onepage-4.html">One Page</a>
@@ -283,7 +286,10 @@
                                                         </div>
                                                         <div class="col-md-1-5 col-sm-6 text-center">
                                                             <div class="relative hover text-center overflow-hidden rounded-1">
-                                                                <img src="images/demo/homepage-5.webp" class="w-100 relative hover-scale-1-1" alt="Главная страница 5 — резиденция Homely">
+                                                                <img src="images/demo/homepage-5.webp"
+                                                                     srcset="images/demo/homepage-5-480.webp 480w, images/demo/homepage-5-540.webp 540w, images/demo/homepage-5-720.webp 720w, images/demo/homepage-5-1080.webp 1080w"
+                                                                     sizes="(max-width: 600px) 480px, 240px"
+                                                                     class="w-100 relative hover-scale-1-1" alt="Главная страница 5 — резиденция Homely" title="Вариант дизайна главной страницы 5" width="480" height="320" loading="lazy">
                                                                 <div class="abs abs-centered w-70 z-2 hover-op-1">
                                                                     <a class="btn-main mb-2" href="homepage-5.html">Multipage</a>
                                                                     <a class="btn-main" href="onepage-5.html">One Page</a>
@@ -320,9 +326,7 @@
 
     <main>
         <a href="#" id="back-to-top"></a>
-        <!-- page preloader begin -->
         <div id="de-loader"></div>
-        <!-- page preloader close -->
 
         <section class="bg-dark-1 text-light no-top no-bottom relative overflow-hidden mt-80 mt-sm-50">
             <div class="mh-800">
@@ -334,7 +338,10 @@
                             </div>
                             <div class="col-md-3 xs-hide">
                                 <div class="mt-4 text-md-end wow fadeIn" data-wow-delay=".5s">
-                                    <img src="images/team/1.webp" class="w-80px circle" alt="Эмили Родригес — агент резиденции Homely">
+                                    <img src="images/team/1.webp"
+                                         srcset="images/team/1-480.webp 480w, images/team/1-540.webp 540w, images/team/1-720.webp 720w, images/team/1-1080.webp 1080w"
+                                         sizes="(max-width: 600px) 80px, 120px"
+                                         class="w-80px circle" alt="Эмили Родригес — агент резиденции Homely" title="Агент по продаже резиденции Homely" width="80" height="80" loading="lazy">
                                     <div class="mt-3">
                                         <h4 class="mb-0">Emily Rodriguez</h4>
                                         <div class="fw-500">(+1) 234-5678</div>
@@ -354,7 +361,10 @@
                                 <div class="p-4 bg-blur rounded-1 h-100 wow zoomIn">
                                     <div class="row g-4 align-items-center">
                                         <div class="col-6">
-                                            <img src="images/misc/s1.webp" class="w-100 rounded-1 wow scaleIn" alt="Резиденция Homely — интерьер гостиной">
+                                            <img src="images/misc/s1.webp"
+                                                 srcset="images/misc/s1-480.webp 480w, images/misc/s1-540.webp 540w, images/misc/s1-720.webp 720w, images/misc/s1-1080.webp 1080w"
+                                                 sizes="(max-width: 600px) 480px, (max-width: 900px) 540px, 720px"
+                                                 class="w-100 rounded-1 wow scaleIn" alt="Резиденция Homely — интерьер гостиной" title="Светлая гостиная с панорамными окнами" width="720" height="480" loading="lazy">
                                         </div>
                                         <div class="col-6">
                                             <h3>Live Your Dream</h3>
@@ -367,9 +377,7 @@
                         </div>
                     </div>
                 </div>
-                <div class="wm abs-center z-2 fw-600 text-uppercase">
-                    for sale
-                </div>
+                <div class="wm abs-center z-2 fw-600 text-uppercase">for sale</div>
                 <div class="swiper wow scaleIn">
                     <div class="swiper-wrapper">
                         <div class="swiper-slide">
@@ -402,39 +410,35 @@
                             <div class="col-md-3 col-6">
                                 <div class="relative wow fadeInUp" data-wow-delay=".4s">
                                     <div class="d-flex align-items-center">
-                                        <img src="images/svg/size.svg" class="w-40px me-3" alt="Площадь резиденции Homely">
+                                        <img src="images/svg/size.svg" class="w-40px me-3" alt="Площадь резиденции Homely" title="1665 квадратных футов" width="40" height="40" loading="lazy">
                                         <div class="fs-20">1665 sqft</div>
                                     </div>
                                 </div>
                             </div>
-
                             <div class="col-md-3 col-6">
                                 <div class="relative wow fadeInUp" data-wow-delay=".6s">
                                     <div class="d-flex align-items-center">
-                                        <img src="images/svg/bed.svg" class="w-40px me-3" alt="Спальни резиденции Homely">
+                                        <img src="images/svg/bed.svg" class="w-40px me-3" alt="Спальни резиденции Homely" title="Пять спален" width="40" height="40" loading="lazy">
                                         <div class="fs-20">5 Beds</div>
                                     </div>
                                 </div>
                             </div>
-
                             <div class="col-md-3 col-6">
                                 <div class="relative wow fadeInUp" data-wow-delay=".8s">
                                     <div class="d-flex align-items-center">
-                                        <img src="images/svg/bath.svg" class="w-40px me-3" alt="Ванные комнаты резиденции Homely">
+                                        <img src="images/svg/bath.svg" class="w-40px me-3" alt="Ванные комнаты резиденции Homely" title="Пять ванных комнат" width="40" height="40" loading="lazy">
                                         <div class="fs-20">5 Baths</div>
                                     </div>
                                 </div>
                             </div>
-
                             <div class="col-md-3 col-6">
                                 <div class="relative wow fadeInUp" data-wow-delay="1s">
                                     <div class="d-flex align-items-center">
-                                        <img src="images/svg/car.svg" class="w-40px me-3" alt="Парковка резиденции Homely">
+                                        <img src="images/svg/car.svg" class="w-40px me-3" alt="Парковка резиденции Homely" title="Парковка на пять машин" width="40" height="40" loading="lazy">
                                         <div class="fs-20">5 Cars</div>
                                     </div>
                                 </div>
                             </div>
-
                         </div>
                     </div>
                 </div>
@@ -456,12 +460,14 @@
                 </div>
 
                 <div class="row g-4">
-
                     <div class="col-lg-6 wow fadeInUp">
                         <div class="hover overflow-hidden">
                             <div class="row g-0 align-items-center">
                                 <div class="col-sm-6 wow fadeInLeft">
-                                    <img src="images/misc/s2.webp" class="w-100 rounded-1" alt="Умный дом резиденции Homely">
+                                    <img src="images/misc/s2.webp"
+                                         srcset="images/misc/s2-480.webp 480w, images/misc/s2-540.webp 540w, images/misc/s2-720.webp 720w, images/misc/s2-1080.webp 1080w"
+                                         sizes="(max-width: 600px) 480px, (max-width: 900px) 540px, (max-width: 1200px) 720px, 1080px"
+                                         class="w-100 rounded-1" alt="Умный дом резиденции Homely" title="Система умного дома с управлением со смартфона" width="720" height="480" loading="lazy">
                                 </div>
                                 <div class="col-sm-6 wow fadeInRight">
                                     <div class="p-40">
@@ -477,7 +483,10 @@
                         <div class="hover overflow-hidden">
                             <div class="row g-0 align-items-center">
                                 <div class="col-sm-6 wow fadeInLeft">
-                                    <img src="images/misc/s3.webp" class="w-100 rounded-1" alt="Солнечные панели резиденции Homely">
+                                    <img src="images/misc/s3.webp"
+                                         srcset="images/misc/s3-480.webp 480w, images/misc/s3-540.webp 540w, images/misc/s3-720.webp 720w, images/misc/s3-1080.webp 1080w"
+                                         sizes="(max-width: 600px) 480px, (max-width: 900px) 540px, (max-width: 1200px) 720px, 1080px"
+                                         class="w-100 rounded-1" alt="Солнечные панели резиденции Homely" title="Солнечные панели на крыше дома" width="720" height="480" loading="lazy">
                                 </div>
                                 <div class="col-sm-6 wow fadeInRight">
                                     <div class="p-40">
@@ -498,9 +507,11 @@
                                         <p class="mb-0">Relax in a beautifully designed private pool that offers refreshing water, peaceful ambiance, and the perfect space for leisure at home.</p>
                                     </div>
                                 </div>
-
                                 <div class="col-sm-6 wow fadeInLeft">
-                                    <img src="images/misc/s4.webp" class="w-100 rounded-1" alt="Бассейн резиденции Homely">
+                                    <img src="images/misc/s4.webp"
+                                         srcset="images/misc/s4-480.webp 480w, images/misc/s4-540.webp 540w, images/misc/s4-720.webp 720w, images/misc/s4-1080.webp 1080w"
+                                         sizes="(max-width: 600px) 480px, (max-width: 900px) 540px, (max-width: 1200px) 720px, 1080px"
+                                         class="w-100 rounded-1" alt="Бассейн резиденции Homely" title="Приватный бассейн с зоной отдыха" width="720" height="480" loading="lazy">
                                 </div>
                             </div>
                         </div>
@@ -516,17 +527,19 @@
                                     </div>
                                 </div>
                                 <div class="col-sm-6 wow fadeInLeft">
-                                    <img src="images/misc/s5.webp" class="w-100 rounded-1" alt="Безопасность резиденции Homely">
+                                    <img src="images/misc/s5.webp"
+                                         srcset="images/misc/s5-480.webp 480w, images/misc/s5-540.webp 540w, images/misc/s5-720.webp 720w, images/misc/s5-1080.webp 1080w"
+                                         sizes="(max-width: 600px) 480px, (max-width: 900px) 540px, (max-width: 1200px) 720px, 1080px"
+                                         class="w-100 rounded-1" alt="Безопасность резиденции Homely" title="Система безопасности с видеонаблюдением" width="720" height="480" loading="lazy">
                                 </div>
                             </div>
                         </div>
                     </div>
-
                 </div>
             </div>
         </section>
 
-        <!-- SEO-текст о резиденции Homely -->
+        <!-- SEO-текст -->
         <section id="section-about-text">
             <div class="container">
                 <div class="row g-4">
@@ -536,19 +549,12 @@
                         <div class="spacer-single"></div>
 
                         <p class="wow fadeInUp" data-wow-delay=".3s">Резиденция Homely по адресу 742 Evergreen Terrace в Бруклине — это не просто очередной объект недвижимости. Это дом, в котором архитектурная логика подчинена повседневным потребностям человека, а не наоборот. Построенный в 2019 году, объект занимает 1665 квадратных футов, и каждый из этих метров работает на создание атмосферы спокойствия и функциональности. Планировка выстроена вокруг идеи открытого пространства: гостиная и столовая образуют единую зону, где естественный свет беспрепятственно проникает через панорамные окна, создавая ощущение лёгкости даже в пасмурные дни.</p>
-
                         <p class="wow fadeInUp" data-wow-delay=".4s">Кухня, занимающая 15 квадратных метров, оснащена современным оборудованием и изолирована от общей зоны ровно настолько, чтобы запахи готовки не смешивались с атмосферой отдыха. Пять спален и пять ванных комнат обеспечивают комфорт для семьи любого состава, а мастер-спальня площадью 16 квадратных метров превращается в приватное убежище с собственной ванной и гардеробной. Отдельного внимания заслуживает техническое оснащение: система «умный дом» интегрирует освещение, климат-контроль и безопасность в единый интерфейс, управляемый со смартфона.</p>
-
                         <p class="wow fadeInUp" data-wow-delay=".5s">Солнечные панели, установленные на крыше, генерируют энергию, достаточную для покрытия значительной части потребностей резиденции, что снижает коммунальные расходы и уменьшает углеродный след. Система безопасности включает датчики движения, видеонаблюдение и автоматические уведомления, позволяя владельцам чувствовать себя защищёнными независимо от того, находятся они дома или в отъезде. Приватный бассейн, расположенный в задней части участка, окружён зоной отдыха с деревянным настилом и небольшим садом. В жаркие летние дни это место становится центром притяжения для всей семьи, а в прохладные месяцы — пространством для утренних упражнений или вечернего расслабления.</p>
-
                         <p class="wow fadeInUp" data-wow-delay=".6s">Гараж на пять машин и кладовая площадью 4 квадратных метра дополняют картину: первый решает проблему парковки в условиях плотной городской застройки, вторая — вопрос хранения сезонных вещей и бытовой техники. Локация резиденции — её скрытое преимущество. Бруклин, в котором находится Homely, известен своим балансом между урбанистической динамикой и атмосферой обжитого района. Продуктовые магазины Trader Joe’s и Whole Foods Market расположены в шести и десяти минутах ходьбы соответственно. Для тех, кто предпочитает готовить дома, это означает возможность покупать свежие продукты без необходимости планировать поездку на автомобиле.</p>
-
                         <p class="wow fadeInUp" data-wow-delay=".7s">Ресторанная сцена района не уступает: Dekalb Market Hall с его разнообразием кухонь находится в восьми минутах ходьбы, а легендарная Juliana’s Pizza — в двенадцати минутах езды. Транспортная доступность превращает Homely в удобную базу для тех, кто работает в Манхэттене или других частях Нью-Йорка. Станция Hoyt–Schermerhorn с доступом к линиям A, C и G находится в пяти минутах ходьбы, Borough Hall с экспресс-маршрутами 2, 3, 4 и 5 — в семи минутах, а Jay St–MetroTech, объединяющая A, C, F и R, — в восьми. Такая плотность транспортных узлов означает, что дорога до работы занимает предсказуемое время, а вечерние возвращения домой не превращаются в испытание.</p>
-
                         <p class="wow fadeInUp" data-wow-delay=".8s">Для семей с детьми важна образовательная инфраструктура. Brooklyn Friends School, независимая школа K–12, расположена в семи минутах ходьбы. St. Ann’s School с сильной программой по искусствам — в пятнадцати минутах. Brooklyn Public Library предлагает не только книги, но и пространство для учёбы и участия в общественных мероприятиях. Медицинская инфраструктура включает Brooklyn Hospital Center в шести минутах езды, CityMD Urgent Care в восьми минутах ходьбы и NYU Langone Health в десяти минутах езды — последний известен своими передовыми специализированными программами.</p>
-
                         <p class="wow fadeInUp" data-wow-delay=".9s">Зелёные зоны района завершают картину. Brooklyn Bridge Park с его набережной и видами на Манхэттен находится в пятнадцати минутах ходьбы, Cadman Plaza Park — в десяти, а Fort Greene Park с историческими тропами и детскими площадками — в шести минутах езды. Эти пространства делают повседневную жизнь разнообразнее: утренняя пробежка, прогулка с собакой или пикник в выходной день перестают быть событием, требующим планирования.</p>
-
                         <p class="wow fadeInUp" data-wow-delay="1s">Резиденция Homely — это объект, который раскрывает свои качества не через список характеристик, а через опыт проживания. Цена в 250 000 долларов для дома с таким набором параметров в Бруклине отражает не только материальные активы, но и доступ к инфраструктуре, которая обычно остаётся за пределами внимания при первом знакомстве с объектом. Запись на просмотр — первый шаг к тому, чтобы оценить это самостоятельно.</p>
                     </div>
                 </div>
@@ -559,17 +565,17 @@
             <div class="container-fluid">
                 <div class="row relative">
                     <div class="col-lg-12">
-                        <a class="d-block hover popup-youtube overflow-hidden" href="https://www.youtube.com/watch?v=JMyl8K2voHU">
+                        <a class="d-block hover popup-youtube overflow-hidden" href="https://www.youtube.com/watch?v=JMyl8K2voHU" title="Видео-тур по резиденции Homely">
                             <div class="relative overflow-hidden">
                                 <div class="absolute start-0 w-100 abs-middle fs-36 text-white text-center z-2">
                                     <div class="player circle wow scaleIn"><span></span></div>
                                 </div>
                                 <div class="absolute w-100 h-100 top-0 bg-dark hover-op-05"></div>
-                                <img src="images/background/1.webp" class="w-100 hover-scale-1-1" alt="Резиденция Homely — видео-тур по дому в Бруклине">
-
-                                <div class="wm abs-center z-2 fw-600 text-uppercase bottom-0">
-                                    tour
-                                </div>
+                                <img src="images/background/1.webp"
+                                     srcset="images/background/1-480.webp 480w, images/background/1-540.webp 540w, images/background/1-720.webp 720w, images/background/1-1080.webp 1080w"
+                                     sizes="(max-width: 600px) 480px, (max-width: 900px) 540px, (max-width: 1200px) 720px, 1080px"
+                                     class="w-100 hover-scale-1-1" alt="Резиденция Homely — видео-тур по дому" title="Видео-обзор дома в Бруклине" width="1080" height="720" loading="lazy">
+                                <div class="wm abs-center z-2 fw-600 text-uppercase bottom-0">tour</div>
                             </div>
                         </a>
                     </div>
@@ -585,57 +591,37 @@
                             <div class="subtitle wow fadeInUp" data-wow-delay=".2s">Discover</div>
                             <h2 class="wow fadeInUp" data-wow-delay=".4s">Home Floorplans</h2>
                             <div class="relative wow fadeInUp" data-wow-delay=".6s">
-                                <div class="d-flex py-2">
-                                    <div class="w-60">Living Room</div>
-                                    <div class="w-40 fw-600 text-end">20 m²</div>
-                                </div>
-                                <div class="d-flex py-2">
-                                    <div class="w-60">Dinning Room</div>
-                                    <div class="w-40 fw-600 text-end">15 m²</div>
-                                </div>
-                                <div class="d-flex py-2">
-                                    <div class="w-60">Kitchen</div>
-                                    <div class="w-40 fw-600 text-end">15 m²</div>
-                                </div>
-                                <div class="d-flex py-2">
-                                    <div class="w-60">Master Bedroom</div>
-                                    <div class="w-40 fw-600 text-end">16 m²</div>
-                                </div>
-                                <div class="d-flex py-2">
-                                    <div class="w-60">Kids Bedroom 1</div>
-                                    <div class="w-40 fw-600 text-end">12 m²</div>
-                                </div>
-                                <div class="d-flex py-2">
-                                    <div class="w-60">Kids Bedroom 2</div>
-                                    <div class="w-40 fw-600 text-end">12 m²</div>
-                                </div>
-                                <div class="d-flex py-2">
-                                    <div class="w-60">Bath Room</div>
-                                    <div class="w-40 fw-600 text-end">6 m²</div>
-                                </div>
-                                <div class="d-flex py-2">
-                                    <div class="w-60">Garage</div>
-                                    <div class="w-40 fw-600 text-end">40 m²</div>
-                                </div>
-                                <div class="d-flex py-2">
-                                    <div class="w-60">Warehouse</div>
-                                    <div class="w-40 fw-600 text-end">4 m²</div>
-                                </div>
+                                <div class="d-flex py-2"><div class="w-60">Living Room</div><div class="w-40 fw-600 text-end">20 m²</div></div>
+                                <div class="d-flex py-2"><div class="w-60">Dinning Room</div><div class="w-40 fw-600 text-end">15 m²</div></div>
+                                <div class="d-flex py-2"><div class="w-60">Kitchen</div><div class="w-40 fw-600 text-end">15 m²</div></div>
+                                <div class="d-flex py-2"><div class="w-60">Master Bedroom</div><div class="w-40 fw-600 text-end">16 m²</div></div>
+                                <div class="d-flex py-2"><div class="w-60">Kids Bedroom 1</div><div class="w-40 fw-600 text-end">12 m²</div></div>
+                                <div class="d-flex py-2"><div class="w-60">Kids Bedroom 2</div><div class="w-40 fw-600 text-end">12 m²</div></div>
+                                <div class="d-flex py-2"><div class="w-60">Bath Room</div><div class="w-40 fw-600 text-end">6 m²</div></div>
+                                <div class="d-flex py-2"><div class="w-60">Garage</div><div class="w-40 fw-600 text-end">40 m²</div></div>
+                                <div class="d-flex py-2"><div class="w-60">Warehouse</div><div class="w-40 fw-600 text-end">4 m²</div></div>
                             </div>
                         </div>
                     </div>
                     <div class="col-lg-6">
                         <div class="de-tab wow fadeInUp" data-wow-delay=".8s">
-                            <ul class="d-tab-nav mb-4">
-                                <li class="active-tab">Floor 1</li>
-                                <li>Floor 2</li>
-                            </ul>
+                            <ul class="d-tab-nav mb-4"><li class="active-tab">Floor 1</li><li>Floor 2</li></ul>
                             <ul class="d-tab-content">
                                 <li>
-                                    <img src="images/misc/floorplan.webp" class="w-100" alt="Планировка резиденции Homely, этаж 1">
+                                    <a href="images/misc/floorplan.webp" class="image-popup d-block hover" data-lightbox="floorplan" title="Планировка резиденции Homely: первый этаж">
+                                        <img src="images/misc/floorplan.webp"
+                                             srcset="images/misc/floorplan-480.webp 480w, images/misc/floorplan-540.webp 540w, images/misc/floorplan-720.webp 720w, images/misc/floorplan-1080.webp 1080w"
+                                             sizes="(max-width: 600px) 480px, (max-width: 900px) 540px, 720px"
+                                             class="w-100" alt="Планировка резиденции Homely, этаж 1" title="План первого этажа дома" width="720" height="480" loading="lazy">
+                                    </a>
                                 </li>
                                 <li>
-                                    <img src="images/misc/floorplan.webp" class="w-100" alt="Планировка резиденции Homely, этаж 2">
+                                    <a href="images/misc/floorplan.webp" class="image-popup d-block hover" data-lightbox="floorplan" title="Планировка резиденции Homely: второй этаж">
+                                        <img src="images/misc/floorplan.webp"
+                                             srcset="images/misc/floorplan-480.webp 480w, images/misc/floorplan-540.webp 540w, images/misc/floorplan-720.webp 720w, images/misc/floorplan-1080.webp 1080w"
+                                             sizes="(max-width: 600px) 480px, (max-width: 900px) 540px, 720px"
+                                             class="w-100" alt="Планировка резиденции Homely, этаж 2" title="План второго этажа дома" width="720" height="480" loading="lazy">
+                                    </a>
                                 </li>
                             </ul>
                         </div>
@@ -665,91 +651,51 @@
                 <div class="row">
                     <div class="col-lg-12">
                         <div id="services-carousel" class="owl-2-cols-center owl-carousel owl-theme wow fadeInUp">
-                            <!-- item begin -->
                             <div class="item">
-                                <a href="images/gallery/1.webp" class="image-popup d-block hover">
+                                <a href="images/gallery/1.webp" class="image-popup d-block hover" data-lightbox="gallery" title="Гостиная резиденции Homely: панорамные окна и открытая планировка">
                                     <div class="relative overflow-hidden rounded-1">
-                                        <div class="absolute start-0 w-100 hover-op-1 p-5 abs-middle z-2 text-center text-white z-3">
-                                            View
-                                        </div>
-                                        <div class="absolute start-0 w-100 h-100 overlay-black-5 hover-op-1 z-2"></div>
-                                        <img src="images/gallery/1.webp" class="w-100 hover-scale-1-2" alt="Резиденция Homely — гостиная">
-                                        <div class="abs z-2 bottom-0 mb-3 w-100 text-center hover-op-0">
-                                            <h4 class="text-light mb-3">Living Room</h4>
-                                        </div>
+                                        <img src="images/gallery/1.webp" class="w-100 hover-scale-1-2" alt="Резиденция Homely — гостиная" title="Просторная гостиная с панорамными окнами" width="480" height="320" loading="lazy">
+                                        <div class="abs z-2 bottom-0 mb-3 w-100 text-center hover-op-0"><h4 class="text-light mb-3">Living Room</h4></div>
                                         <div class="gradient-edge-bottom abs w-100 h-50 op-5 bottom-0"></div>
                                     </div>
                                 </a>
                             </div>
-                            <!-- item end -->
-                            <!-- item begin -->
                             <div class="item">
-                                <a href="images/gallery/2.webp" class="image-popup d-block hover">
+                                <a href="images/gallery/2.webp" class="image-popup d-block hover" data-lightbox="gallery" title="Мастер-спальня резиденции Homely: 16 м², собственная ванная">
                                     <div class="relative overflow-hidden rounded-1">
-                                        <div class="absolute start-0 w-100 hover-op-1 p-5 abs-middle z-2 text-center text-white z-3">
-                                            View
-                                        </div>
-                                        <div class="absolute start-0 w-100 h-100 overlay-black-5 hover-op-1 z-2"></div>
-                                        <img src="images/gallery/2.webp" class="w-100 hover-scale-1-2" alt="Резиденция Homely — мастер-спальня">
-                                        <div class="abs z-2 bottom-0 mb-3 w-100 text-center hover-op-0">
-                                            <h4 class="text-light mb-3">Master Bedroom</h4>
-                                        </div>
+                                        <img src="images/gallery/2.webp" class="w-100 hover-scale-1-2" alt="Резиденция Homely — мастер-спальня" title="Приватное убежище с собственной ванной" width="480" height="320" loading="lazy">
+                                        <div class="abs z-2 bottom-0 mb-3 w-100 text-center hover-op-0"><h4 class="text-light mb-3">Master Bedroom</h4></div>
                                         <div class="gradient-edge-bottom abs w-100 h-50 op-5 bottom-0"></div>
                                     </div>
                                 </a>
                             </div>
-                            <!-- item end -->
-                            <!-- item begin -->
                             <div class="item">
-                                <a href="images/gallery/3.webp" class="image-popup d-block hover">
+                                <a href="images/gallery/3.webp" class="image-popup d-block hover" data-lightbox="gallery" title="Столовая резиденции Homely: 15 м², объединена с гостиной">
                                     <div class="relative overflow-hidden rounded-1">
-                                        <div class="absolute start-0 w-100 hover-op-1 p-5 abs-middle z-2 text-center text-white z-3">
-                                            View
-                                        </div>
-                                        <div class="absolute start-0 w-100 h-100 overlay-black-5 hover-op-1 z-2"></div>
-                                        <img src="images/gallery/3.webp" class="w-100 hover-scale-1-2" alt="Резиденция Homely — столовая">
-                                        <div class="abs z-2 bottom-0 mb-3 w-100 text-center hover-op-0">
-                                            <h4 class="text-light mb-3">Dinning Room</h4>
-                                        </div>
+                                        <img src="images/gallery/3.webp" class="w-100 hover-scale-1-2" alt="Резиденция Homely — столовая" title="Открытая зона столовой с естественным светом" width="480" height="320" loading="lazy">
+                                        <div class="abs z-2 bottom-0 mb-3 w-100 text-center hover-op-0"><h4 class="text-light mb-3">Dinning Room</h4></div>
                                         <div class="gradient-edge-bottom abs w-100 h-50 op-5 bottom-0"></div>
                                     </div>
                                 </a>
                             </div>
-                            <!-- item end -->
-                            <!-- item begin -->
                             <div class="item">
-                                <a href="images/gallery/4.webp" class="image-popup d-block hover">
+                                <a href="images/gallery/4.webp" class="image-popup d-block hover" data-lightbox="gallery" title="Кухня резиденции Homely: 15 м², современное оборудование">
                                     <div class="relative overflow-hidden rounded-1">
-                                        <div class="absolute start-0 w-100 hover-op-1 p-5 abs-middle z-2 text-center text-white z-3">
-                                            View
-                                        </div>
-                                        <div class="absolute start-0 w-100 h-100 overlay-black-5 hover-op-1 z-2"></div>
-                                        <img src="images/gallery/4.webp" class="w-100 hover-scale-1-2" alt="Резиденция Homely — кухня">
-                                        <div class="abs z-2 bottom-0 mb-3 w-100 text-center hover-op-0">
-                                            <h4 class="text-light mb-3">Kitchen</h4>
-                                        </div>
+                                        <img src="images/gallery/4.webp" class="w-100 hover-scale-1-2" alt="Резиденция Homely — кухня" title="Кухня с современной техникой" width="480" height="320" loading="lazy">
+                                        <div class="abs z-2 bottom-0 mb-3 w-100 text-center hover-op-0"><h4 class="text-light mb-3">Kitchen</h4></div>
                                         <div class="gradient-edge-bottom abs w-100 h-50 op-5 bottom-0"></div>
                                     </div>
                                 </a>
                             </div>
-                            <!-- item end -->
-                            <!-- item begin -->
                             <div class="item">
-                                <a href="images/gallery/5.webp" class="image-popup d-block hover">
+                                <a href="images/gallery/5.webp" class="image-popup d-block hover" data-lightbox="gallery" title="Ванная комната резиденции Homely: 6 м², современная отделка">
                                     <div class="relative overflow-hidden rounded-1">
-                                        <div class="absolute start-0 w-100 hover-op-1 p-5 abs-middle z-2 text-center text-white z-3">
-                                            View
-                                        </div>
-                                        <div class="absolute start-0 w-100 h-100 overlay-black-5 hover-op-1 z-2"></div>
-                                        <img src="images/gallery/5.webp" class="w-100 hover-scale-1-2" alt="Резиденция Homely — ванная комната">
-                                        <div class="abs z-2 bottom-0 mb-3 w-100 text-center hover-op-0">
-                                            <h4 class="text-light mb-3">Bathroom</h4>
-                                        </div>
+                                        <img src="images/gallery/5.webp" class="w-100 hover-scale-1-2" alt="Резиденция Homely — ванная комната" title="Ванная с современной сантехникой" width="480" height="320" loading="lazy">
+                                        <div class="abs z-2 bottom-0 mb-3 w-100 text-center hover-op-0"><h4 class="text-light mb-3">Bathroom</h4></div>
                                         <div class="gradient-edge-bottom abs w-100 h-50 op-5 bottom-0"></div>
                                     </div>
                                 </a>
                             </div>
-                            <!-- item end -->
                         </div>
                     </div>
                 </div>
@@ -768,216 +714,49 @@
                   <div class="col-lg-12">
                     <div class="de-tab">
                       <ul class="d-tab-nav mb-4 border-bottom pb-4 d-flex">
-                        <li class="active-tab">Grocery</li>
-                        <li>Dining</li>
-                        <li>Transportation</li>
-                        <li>Education</li>
-                        <li>Hospitals</li>
-                        <li>Parks</li>
+                        <li class="active-tab">Grocery</li><li>Dining</li><li>Transportation</li><li>Education</li><li>Hospitals</li><li>Parks</li>
                       </ul>
                       <ul class="d-tab-content">
                         <li class="active">
                           <div class="row g-4">
-                            <div class="col-lg-4">
-                              <div class="relative">
-                                <i class="fa-solid fa-cart-shopping text-dark fs-40 abs lh-1 pt-2"></i>
-                                <div class="ps-100">
-                                  <h4 class="mb-0">Trader Joe’s</h4>
-                                  <div class="mb-2">6 min walk</div>
-                                  <p>Popular grocery destination with high-quality selections.</p>
-                                </div>
-                              </div>
-                            </div>
-                            <div class="col-lg-4">
-                              <div class="relative">
-                                <i class="fa-solid fa-cart-shopping text-dark fs-40 abs lh-1 pt-2"></i>
-                                <div class="ps-100">
-                                  <h4 class="mb-0">Whole Foods Market</h4>
-                                  <div class="mb-2">10 min walk</div>
-                                  <p>Premium organic produce and gourmet ingredients.</p>
-                                </div>
-                              </div>
-                            </div>
-                            <div class="col-lg-4">
-                              <div class="relative">
-                                <i class="fa-solid fa-cart-shopping text-dark fs-40 abs lh-1 pt-2"></i>
-                                <div class="ps-100">
-                                  <h4 class="mb-0">City Point BKLYN</h4>
-                                  <div class="mb-2">8–10 min walk</div>
-                                  <p>Retail center with Trader Joe’s, Target, Dekalb Market Hall.</p>
-                                </div>
-                              </div>
-                            </div>
+                            <div class="col-lg-4"><div class="relative"><i class="fa-solid fa-cart-shopping text-dark fs-40 abs lh-1 pt-2"></i><div class="ps-100"><h4 class="mb-0">Trader Joe’s</h4><div class="mb-2">6 min walk</div><p>Popular grocery destination with high-quality selections.</p></div></div></div>
+                            <div class="col-lg-4"><div class="relative"><i class="fa-solid fa-cart-shopping text-dark fs-40 abs lh-1 pt-2"></i><div class="ps-100"><h4 class="mb-0">Whole Foods Market</h4><div class="mb-2">10 min walk</div><p>Premium organic produce and gourmet ingredients.</p></div></div></div>
+                            <div class="col-lg-4"><div class="relative"><i class="fa-solid fa-cart-shopping text-dark fs-40 abs lh-1 pt-2"></i><div class="ps-100"><h4 class="mb-0">City Point BKLYN</h4><div class="mb-2">8–10 min walk</div><p>Retail center with Trader Joe’s, Target, Dekalb Market Hall.</p></div></div></div>
                           </div>
                         </li>
                         <li>
                           <div class="row g-4">
-                            <div class="col-lg-4">
-                              <div class="relative">
-                                <i class="fa-solid fa-utensils text-dark fs-40 abs lh-1 pt-2"></i>
-                                <div class="ps-100">
-                                  <h4 class="mb-0">Butler Café</h4>
-                                  <div class="mb-2">7 min walk</div>
-                                  <p>Stylish café with artisan pastries and handcrafted coffee.</p>
-                                </div>
-                              </div>
-                            </div>
-                            <div class="col-lg-4">
-                              <div class="relative">
-                                <i class="fa-solid fa-utensils text-dark fs-40 abs lh-1 pt-2"></i>
-                                <div class="ps-100">
-                                  <h4 class="mb-0">Dekalb Market Hall</h4>
-                                  <div class="mb-2">8 min walk</div>
-                                  <p>Large food hall offering diverse cuisines and local flavors.</p>
-                                </div>
-                              </div>
-                            </div>
-                            <div class="col-lg-4">
-                              <div class="relative">
-                                <i class="fa-solid fa-utensils text-dark fs-40 abs lh-1 pt-2"></i>
-                                <div class="ps-100">
-                                  <h4 class="mb-0">Juliana’s Pizza</h4>
-                                  <div class="mb-2">12 min drive</div>
-                                  <p>Famous Brooklyn pizza spot known for coal-fired pies.</p>
-                                </div>
-                              </div>
-                            </div>
+                            <div class="col-lg-4"><div class="relative"><i class="fa-solid fa-utensils text-dark fs-40 abs lh-1 pt-2"></i><div class="ps-100"><h4 class="mb-0">Butler Café</h4><div class="mb-2">7 min walk</div><p>Stylish café with artisan pastries and handcrafted coffee.</p></div></div></div>
+                            <div class="col-lg-4"><div class="relative"><i class="fa-solid fa-utensils text-dark fs-40 abs lh-1 pt-2"></i><div class="ps-100"><h4 class="mb-0">Dekalb Market Hall</h4><div class="mb-2">8 min walk</div><p>Large food hall offering diverse cuisines and local flavors.</p></div></div></div>
+                            <div class="col-lg-4"><div class="relative"><i class="fa-solid fa-utensils text-dark fs-40 abs lh-1 pt-2"></i><div class="ps-100"><h4 class="mb-0">Juliana’s Pizza</h4><div class="mb-2">12 min drive</div><p>Famous Brooklyn pizza spot known for coal-fired pies.</p></div></div></div>
                           </div>
                         </li>
                         <li>
                           <div class="row g-4">
-                            <div class="col-lg-4">
-                              <div class="relative">
-                                <i class="fa-solid fa-train-subway text-dark fs-40 abs lh-1 pt-2"></i>
-                                <div class="ps-100">
-                                  <h4 class="mb-0">Hoyt–Schermerhorn (A, C, G)</h4>
-                                  <div class="mb-2">5 min walk</div>
-                                  <p>Direct access to major Brooklyn and Manhattan subway lines.</p>
-                                </div>
-                              </div>
-                            </div>
-                            <div class="col-lg-4">
-                              <div class="relative">
-                                <i class="fa-solid fa-train-subway text-dark fs-40 abs lh-1 pt-2"></i>
-                                <div class="ps-100">
-                                  <h4 class="mb-0">Borough Hall (2, 3, 4, 5)</h4>
-                                  <div class="mb-2">7 min walk</div>
-                                  <p>Fast connection to Manhattan and Uptown via express routes.</p>
-                                </div>
-                              </div>
-                            </div>
-                            <div class="col-lg-4">
-                              <div class="relative">
-                                <i class="fa-solid fa-train-subway text-dark fs-40 abs lh-1 pt-2"></i>
-                                <div class="ps-100">
-                                  <h4 class="mb-0">Jay St–MetroTech (A, C, F, R)</h4>
-                                  <div class="mb-2">8 min walk</div>
-                                  <p>A major transit hub with multiple subway connections.</p>
-                                </div>
-                              </div>
-                            </div>
+                            <div class="col-lg-4"><div class="relative"><i class="fa-solid fa-train-subway text-dark fs-40 abs lh-1 pt-2"></i><div class="ps-100"><h4 class="mb-0">Hoyt–Schermerhorn (A, C, G)</h4><div class="mb-2">5 min walk</div><p>Direct access to major Brooklyn and Manhattan subway lines.</p></div></div></div>
+                            <div class="col-lg-4"><div class="relative"><i class="fa-solid fa-train-subway text-dark fs-40 abs lh-1 pt-2"></i><div class="ps-100"><h4 class="mb-0">Borough Hall (2, 3, 4, 5)</h4><div class="mb-2">7 min walk</div><p>Fast connection to Manhattan and Uptown via express routes.</p></div></div></div>
+                            <div class="col-lg-4"><div class="relative"><i class="fa-solid fa-train-subway text-dark fs-40 abs lh-1 pt-2"></i><div class="ps-100"><h4 class="mb-0">Jay St–MetroTech (A, C, F, R)</h4><div class="mb-2">8 min walk</div><p>A major transit hub with multiple subway connections.</p></div></div></div>
                           </div>
                         </li>
                         <li>
                           <div class="row g-4">
-                            <div class="col-lg-4">
-                              <div class="relative">
-                                <i class="fa-solid fa-school text-dark fs-40 abs lh-1 pt-2"></i>
-                                <div class="ps-100">
-                                  <h4 class="mb-0">Brooklyn Friends School</h4>
-                                  <div class="mb-2">7 min walk</div>
-                                  <p>Independent K–12 school known for academic excellence.</p>
-                                </div>
-                              </div>
-                            </div>
-                            <div class="col-lg-4">
-                              <div class="relative">
-                                <i class="fa-solid fa-school text-dark fs-40 abs lh-1 pt-2"></i>
-                                <div class="ps-100">
-                                  <h4 class="mb-0">St. Ann’s School</h4>
-                                  <div class="mb-2">15 min walk</div>
-                                  <p>Prestigious private school with strong arts programs.</p>
-                                </div>
-                              </div>
-                            </div>
-                            <div class="col-lg-4">
-                              <div class="relative">
-                                <i class="fa-solid fa-book text-dark fs-40 abs lh-1 pt-2"></i>
-                                <div class="ps-100">
-                                  <h4 class="mb-0">Brooklyn Public Library</h4>
-                                  <div class="mb-2">8 min walk</div>
-                                  <p>Community library offering events, books, and study spaces.</p>
-                                </div>
-                              </div>
-                            </div>
+                            <div class="col-lg-4"><div class="relative"><i class="fa-solid fa-school text-dark fs-40 abs lh-1 pt-2"></i><div class="ps-100"><h4 class="mb-0">Brooklyn Friends School</h4><div class="mb-2">7 min walk</div><p>Independent K–12 school known for academic excellence.</p></div></div></div>
+                            <div class="col-lg-4"><div class="relative"><i class="fa-solid fa-school text-dark fs-40 abs lh-1 pt-2"></i><div class="ps-100"><h4 class="mb-0">St. Ann’s School</h4><div class="mb-2">15 min walk</div><p>Prestigious private school with strong arts programs.</p></div></div></div>
+                            <div class="col-lg-4"><div class="relative"><i class="fa-solid fa-book text-dark fs-40 abs lh-1 pt-2"></i><div class="ps-100"><h4 class="mb-0">Brooklyn Public Library</h4><div class="mb-2">8 min walk</div><p>Community library offering events, books, and study spaces.</p></div></div></div>
                           </div>
                         </li>
                         <li>
                           <div class="row g-4">
-                            <div class="col-lg-4">
-                              <div class="relative">
-                                <i class="fa-solid fa-hospital text-dark fs-40 abs lh-1 pt-2"></i>
-                                <div class="ps-100">
-                                  <h4 class="mb-0">Brooklyn Hospital Center</h4>
-                                  <div class="mb-2">6 min drive</div>
-                                  <p>Full-service community hospital with emergency care.</p>
-                                </div>
-                              </div>
-                            </div>
-                            <div class="col-lg-4">
-                              <div class="relative">
-                                <i class="fa-solid fa-hospital-user text-dark fs-40 abs lh-1 pt-2"></i>
-                                <div class="ps-100">
-                                  <h4 class="mb-0">CityMD Urgent Care</h4>
-                                  <div class="mb-2">8 min walk</div>
-                                  <p>Convenient urgent care for non-emergency medical needs.</p>
-                                </div>
-                              </div>
-                            </div>
-                            <div class="col-lg-4">
-                              <div class="relative">
-                                <i class="fa-solid fa-suitcase-medical text-dark fs-40 abs lh-1 pt-2"></i>
-                                <div class="ps-100">
-                                  <h4 class="mb-0">NYU Langone Health</h4>
-                                  <div class="mb-2">10 min drive</div>
-                                  <p>Top-rated hospital offering advanced medical specialties.</p>
-                                </div>
-                              </div>
-                            </div>
+                            <div class="col-lg-4"><div class="relative"><i class="fa-solid fa-hospital text-dark fs-40 abs lh-1 pt-2"></i><div class="ps-100"><h4 class="mb-0">Brooklyn Hospital Center</h4><div class="mb-2">6 min drive</div><p>Full-service community hospital with emergency care.</p></div></div></div>
+                            <div class="col-lg-4"><div class="relative"><i class="fa-solid fa-hospital-user text-dark fs-40 abs lh-1 pt-2"></i><div class="ps-100"><h4 class="mb-0">CityMD Urgent Care</h4><div class="mb-2">8 min walk</div><p>Convenient urgent care for non-emergency medical needs.</p></div></div></div>
+                            <div class="col-lg-4"><div class="relative"><i class="fa-solid fa-suitcase-medical text-dark fs-40 abs lh-1 pt-2"></i><div class="ps-100"><h4 class="mb-0">NYU Langone Health</h4><div class="mb-2">10 min drive</div><p>Top-rated hospital offering advanced medical specialties.</p></div></div></div>
                           </div>
                         </li>
                         <li>
                           <div class="row g-4">
-                            <div class="col-lg-4">
-                              <div class="relative">
-                                <i class="fa-solid fa-tree text-dark fs-40 abs lh-1 pt-2"></i>
-                                <div class="ps-100">
-                                  <h4 class="mb-0">Brooklyn Bridge Park</h4>
-                                  <div class="mb-2">15 min walk</div>
-                                  <p>Scenic waterfront park with recreation and skyline views.</p>
-                                </div>
-                              </div>
-                            </div>
-                            <div class="col-lg-4">
-                              <div class="relative">
-                                <i class="fa-solid fa-tree text-dark fs-40 abs lh-1 pt-2"></i>
-                                <div class="ps-100">
-                                  <h4 class="mb-0">Cadman Plaza Park</h4>
-                                  <div class="mb-2">10 min walk</div>
-                                  <p>Green open space perfect for walking, jogging, and relaxing.</p>
-                                </div>
-                              </div>
-                            </div>
-                            <div class="col-lg-4">
-                              <div class="relative">
-                                <i class="fa-solid fa-mountain-sun text-dark fs-40 abs lh-1 pt-2"></i>
-                                <div class="ps-100">
-                                  <h4 class="mb-0">Fort Greene Park</h4>
-                                  <div class="mb-2">6 min drive</div>
-                                  <p>Historic park with trails, playgrounds, and community events.</p>
-                                </div>
-                              </div>
-                            </div>
+                            <div class="col-lg-4"><div class="relative"><i class="fa-solid fa-tree text-dark fs-40 abs lh-1 pt-2"></i><div class="ps-100"><h4 class="mb-0">Brooklyn Bridge Park</h4><div class="mb-2">15 min walk</div><p>Scenic waterfront park with recreation and skyline views.</p></div></div></div>
+                            <div class="col-lg-4"><div class="relative"><i class="fa-solid fa-tree text-dark fs-40 abs lh-1 pt-2"></i><div class="ps-100"><h4 class="mb-0">Cadman Plaza Park</h4><div class="mb-2">10 min walk</div><p>Green open space perfect for walking, jogging, and relaxing.</p></div></div></div>
+                            <div class="col-lg-4"><div class="relative"><i class="fa-solid fa-mountain-sun text-dark fs-40 abs lh-1 pt-2"></i><div class="ps-100"><h4 class="mb-0">Fort Greene Park</h4><div class="mb-2">6 min drive</div><p>Historic park with trails, playgrounds, and community events.</p></div></div></div>
                           </div>
                         </li>
                       </ul>
@@ -994,9 +773,11 @@
                         <div class="subtitle wow fadeInUp">Contact Us</div>
                         <h2 class="wow fadeInUp" data-wow-delay=".2s">Schedule a Home Tour</h2>
                         <p class="wow fadeInUp" data-wow-delay=".5s">Interested in this property or ready to see it in person? Send us your request and we’ll arrange a visit at your convenience.</p>
-
                         <div class="mt-4 wow fadeInUp" data-wow-delay=".6s">
-                            <img src="images/team/1.webp" class="w-80px circle" alt="Эмили Родригес — агент резиденции Homely">
+                            <img src="images/team/1.webp"
+                                 srcset="images/team/1-480.webp 480w, images/team/1-540.webp 540w, images/team/1-720.webp 720w, images/team/1-1080.webp 1080w"
+                                 sizes="(max-width: 600px) 80px, 120px"
+                                 class="w-80px circle" alt="Эмили Родригес — агент резиденции Homely" title="Свяжитесь с агентом для просмотра" width="80" height="80" loading="lazy">
                             <div class="mt-3">
                                 <h4 class="mb-0">Emily Rodriguez</h4>
                                 <div class="fw-500 id-color">(+1) 234-5678</div>
@@ -1007,12 +788,8 @@
                     <div class="col-lg-8 wow fadeInUp" data-wow-delay=".8s">
                         <form name="contactForm" id="contact_form" method="post" action="visit.php">
                             <div class="row g-4">
-                                <div class="col-md-6">
-                                    <input type="text" name="name" id="name" class="form-control" placeholder="Your Name" required>
-                                </div>
-                                <div class="col-md-6">
-                                    <input type="text" name="email" id="email" class="form-control" placeholder="Your Email" required>
-                                </div>
+                                <div class="col-md-6"><input type="text" name="name" id="name" class="form-control" placeholder="Your Name" required></div>
+                                <div class="col-md-6"><input type="text" name="email" id="email" class="form-control" placeholder="Your Email" required></div>
                                 <div class="col-md-6">
                                     <div id="date" class="relative input-group date" data-date-format="mm-dd-yyyy">
                                         <i class="absolute top-0 end-0 id-color pt-3 pe-3 icofont-calendar"></i>
@@ -1023,39 +800,22 @@
                                 <div class="col-md-6">
                                     <div class="relative">
                                         <select name="time" id="time" class="form-control">
-                                            <option value="10:00">10:00</option>
-                                            <option value="11:00">11:00</option>
-                                            <option value="12:00">12:00</option>
-                                            <option value="13:00">13:00</option>
-                                            <option value="14:00">14:00</option>
-                                            <option value="15:00">15:00</option>
-                                            <option value="16:00">16:00</option>
-                                            <option value="17:00">17:00</option>
-                                            <option value="18:00">18:00</option>
-                                            <option value="19:00">19:00</option>
-                                            <option value="20:00">20:00</option>
+                                            <option value="10:00">10:00</option><option value="11:00">11:00</option><option value="12:00">12:00</option>
+                                            <option value="13:00">13:00</option><option value="14:00">14:00</option><option value="15:00">15:00</option>
+                                            <option value="16:00">16:00</option><option value="17:00">17:00</option><option value="18:00">18:00</option>
+                                            <option value="19:00">19:00</option><option value="20:00">20:00</option>
                                         </select>
                                         <i class="absolute top-0 end-0 id-color pt-3 pe-3 icofont-simple-down"></i>
                                     </div>
                                 </div>
-                                <div class="col-md-12">
-                                    <textarea name="message" id="message" class="form-control h-100px" placeholder="Tell us your preferred date, time, or any questions" required></textarea>
-                                </div>
-                                <div class="col-md-12">
-                                    <div id='submit'>
-                                        <input type='submit' id='send_message' value='Request a Visit' class="btn-main">
-                                    </div>
-                                </div>
+                                <div class="col-md-12"><textarea name="message" id="message" class="form-control h-100px" placeholder="Tell us your preferred date, time, or any questions" required></textarea></div>
+                                <div class="col-md-12"><div id='submit'><input type='submit' id='send_message' value='Request a Visit' class="btn-main"></div></div>
                             </div>
                         </form>
                         <div id="success_message" class="bg-color mt-4 p-40 rounded-3 shadow-sm">
                           <h4 class="mb-2">Home Visit Request Received!</h4>
-                          <p class="mb-0">
-                            Thank you <strong><span id="user_name"></span></strong> for submitting your home visit request.
-                            Our team will review your details and contact you shortly to schedule the visit.
-                          </p>
+                          <p class="mb-0">Thank you <strong><span id="user_name"></span></strong> for submitting your home visit request. Our team will review your details and contact you shortly to schedule the visit.</p>
                         </div>
-
                     </div>
                 </div>
             </div>
@@ -1077,7 +837,6 @@
                 </div>
             </div>
         </section>
-
     </main>
 
     <footer class="text-light section-dark">
@@ -1091,14 +850,13 @@
                             Brooklyn, NY 11201
                         </div>
                         <div>
-                            <img src="images/logo-white.webp" class="w-150px" alt="Резиденция Homely — логотип"><br>
+                            <img src="images/logo-white.webp" class="w-150px" alt="Резиденция Homely — логотип" title="Белый логотип Homely" width="150" height="50"><br>
                             <div class="social-icons mb-sm-30 mt-4">
                                 <a href="https://www.facebook.com/homely"><i class="fa-brands fa-facebook-f"></i></a>
                                 <a href="https://www.instagram.com/homely"><i class="fa-brands fa-instagram"></i></a>
                                 <a href="https://twitter.com/homely"><i class="fa-brands fa-twitter"></i></a>
                                 <a href="https://www.youtube.com/homely"><i class="fa-brands fa-youtube"></i></a>
                             </div>
-
                         </div>
                         <div>
                             <h3 class="fs-20">Contact Us</h3>
@@ -1110,30 +868,19 @@
             </div>
         </div>
         <div class="subfooter">
-            <div class="container">
-                <div class="row">
-                    <div class="col-md-12 text-center">
-                        Copyright 2025 - Homely by Designesia
-                    </div>
-                </div>
-            </div>
+            <div class="container"><div class="row"><div class="col-md-12 text-center">Copyright 2025 - Homely by Designesia</div></div></div>
         </div>
     </footer>
 
-    <!-- Javascript Files
-    ================================================== -->
     <script src="js/vendors.js"></script>
     <script src="js/designesia.js"></script>
     <script src="js/custom-marquee.js"></script>
     <script src="js/custom-datepicker.js"></script>
     <script src="js/validation-visit.js"></script>
-
-    <!-- swiper slider -->
     <script src="js/swiper.js"></script>
     <script src="js/custom-swiper-1.js"></script>
 
 </body>
-
 </html>
 
 </html>
