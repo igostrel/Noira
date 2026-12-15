@@ -1,2 +1,6 @@
 User-agent: *
-Disallow: /images/
+Allow: /
+Disallow:
+
+Sitemap: https://homely.com/sitemap.xml
+Sitemap: https://homely.com/sitemap-images.xml
